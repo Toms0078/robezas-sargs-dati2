@@ -1,9 +1,27 @@
 {
- "updatedAt": "2026-11-28T21:19:35Z",
- "checkedAt": "2026-11-28T21:19:35Z",
- "note": "Mūsu reģionā aktīvu trauksmju nav.",
+ "updatedAt": "2026-11-29T02:18:17Z",
+ "checkedAt": "2026-11-29T02:18:17Z",
+ "note": "Aktīvas trauksmes mūsu reģionā: 1.",
  "source": "GitHub Actions + Gemini",
  "alerts": [
+  {
+   "id": "pl-2026-11-28-002",
+   "cc": "PL",
+   "kind": "warning",
+   "level": "yellow",
+   "status": "active",
+   "start": "2026-11-28T21:38:00Z",
+   "end": null,
+   "areas": [
+    "PL"
+   ],
+   "channel": "official",
+   "title": "Polijā izsludināts RCB brīdinājums un paaugstināta pretgaisa aizsardzības gatavība.",
+   "text": "Iedzīvotājiem jāseko līdzi oficiālajai informācijai saistībā ar paaugstinātu drošības risku.",
+   "source": "Warszawa w Pigułce",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd0pWeEpTcWJhbkh5WGFWTVQyQVJiZUhOU3JTRGVGUld1ZElfZVJMeHlBWl90WDA2eVJTNWJnS2VPV0NoQlF1WDIwR2VSTUU1TEhOa1hGWElGd21sZEdhZ04tRXdpeE1iVHpieDhhYUNscTJIRnVJb25Zdjg3TlBJbmwtcExBUzdNaXQ4SGx6aFE?oc=5",
+   "via": "gemini-fast"
+  },
   {
    "id": "pl-2026-11-28-001",
    "cc": "PL",
@@ -11,15 +29,15 @@
    "level": "yellow",
    "status": "ended",
    "start": "2026-11-28T19:50:00Z",
-   "end": "2026-11-28T20:34:00Z",
+   "end": "2026-11-28T21:24:00Z",
    "areas": [
     "PL-lubelskie"
    ],
    "channel": "official",
-   "title": "Polijā izsludināts un atcelts RCB brīdinājums Ļubļinas vojevodistē saistībā ar Krievijas uzbrukumu Ukrainai.",
-   "text": "Iedzīvotājiem tika izziņota paaugstināta gaisa telpas aizsardzības gatavība, brīdinājums vēlāk atcelts.",
+   "title": "Polijā atcelts RCB brīdinājums Ļubļinas vojevodistē.",
+   "text": "Iedzīvotājiem vairs nav spēkā iepriekš izsludinātie drošības pasākumi.",
    "source": "WP Wiadomości",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSWMzMThxZF9DQ0dfQi14NlNRaVJ4aWpOd0c5R3B3UHpWMXlnMmJnMTBCT1JyOTRFNGNwREJ2Z0lla0Y0ak5vd0RuRlRZREx0YVdnaXJvSFhjSWFJVmdDWjJWcHdiVTQ4bFI2VWlVTC1xTGJzVTVES3dxV1FHV3BWZ3c2WjB4cDZEVHRJVGpGemo5VTIwUEpMRQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUDRkWHZyWFdrTVJGcWtsNzNOcE4tMVNTN0lmcFZ5X1N6dWxIc3ladW1qdmdwZGVRaG14Zmt2Z3ZRNkxXdm9JdDQ2TzJoRV85ZENvRGdNajhmb2g4OFR2MlU0RURYTDBFM0xHZjR1UWUzVGRQekdFN1JvcDl3UUNsOW9sX3YzSU15OTBtOXJR?oc=5",
    "via": "gemini-fast"
   },
   {
@@ -176,25 +194,7 @@
    "source": "LSM",
    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPV3B4WXBTT0VQUThrUFA1azJuTi1pcnlDblhoYzY1UGowZklSdEF0N3RkckRoYWhIQXV6REZ3eWhUMHFJUHN6cE9aSXhQRm10SFNxTFRZczdFMHJzdy1EY0pxcXdGMkUxdVpuU1NJeWI0QnUycGpzX0IzXzA5dXlaWi05a3FFLVF6Zkg1WS0tY09tZWJLTjJ4Vzhudi1qa3o5QVBXM1hlbXJaeXRjR2JVUk1JSXNsMnV5UDNjaGVJUXJaZld6R1pGcXZSMURVUUxzM1FBMjRFMk90RHJmV0trVnFFbXNyWmhyejhjQ2cxU3hXelRaVm54aHlRV0ZGZ2VNUzdZVnJkdUstV1hFT3Nj?oc=5",
    "via": "gemini-fast"
-  },
-  {
-   "id": "ru-2026-11-22-0431",
-   "cc": "RU",
-   "kind": "air",
-   "level": "red",
-   "status": "ended",
-   "start": "2026-11-22T01:31:14Z",
-   "end": null,
-   "areas": [
-    "RU-kaliningrad"
-   ],
-   "channel": "official",
-   "title": "Kaļiņingradas apgabalā izsludināta bezpilota lidaparātu bīstamība (beigas nav paziņotas)",
-   "text": "Iedzīvotājiem izsludināta bezpilota lidaparātu bīstamība, oficiāla informācija par trauksmes beigām nav saņemta.",
-   "source": "prospect.com.ru",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSTMwR09iamx6R2JLS2pjRldfeEJfdmVvbVNBS1hlZkVGT3hvOHVpYVZkWDgwMmJaN2lQYWthdWQ4cVd3S0g0SmhZdG5iNmtxV01WWnZPOVNhb2pQSmYwWGhiOXdReGxzbElvRmFOQUsxVG1jWWhRWXdZNnVXQlRLR0pxR0c3YjNhcm1NVWNlYndzMmRwaHRhdEliRy0xZnBsTmppUmFqNVhaMmVKTFdFY2g0TXJoU3ZBcHpoMnJn?oc=5",
-   "via": "gemini-fast"
   }
  ],
- "fastCheckedAt": "2026-11-28T21:19:35Z"
+ "fastCheckedAt": "2026-11-29T02:18:17Z"
 }
