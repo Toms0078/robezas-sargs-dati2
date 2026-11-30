@@ -1,17 +1,70 @@
 {
- "updated": "2026-11-30T07:37:31Z",
+ "updated": "2026-11-30T07:52:31Z",
  "buoy": [
   56.062,
   20.958
  ],
  "learned_buoy": null,
- "messages_heard": 1463,
+ "messages_heard": 4601,
  "diag": {
-  "static_msgs": 830,
-  "ships_heard": 633,
-  "within_60km": 0,
-  "nearest": [],
-  "dest_like_butinge": []
+  "static_msgs": 1403,
+  "ships_heard": 2272,
+  "within_60km": 16,
+  "nearest": [
+   {
+    "mmsi": 277552000,
+    "name": "NARAS",
+    "km": 39.0,
+    "sog": 0.2
+   },
+   {
+    "mmsi": 277347000,
+    "name": "NIDA",
+    "km": 40.8,
+    "sog": 0
+   },
+   {
+    "mmsi": 277585000,
+    "name": "TAK-9",
+    "km": 41.5,
+    "sog": 0.8
+   },
+   {
+    "mmsi": 244850205,
+    "name": "BOMMEL",
+    "km": 42.1,
+    "sog": 1.5
+   },
+   {
+    "mmsi": 305201000,
+    "name": "KAROLIINA",
+    "km": 42.5,
+    "sog": 0
+   },
+   {
+    "mmsi": 277199060,
+    "name": "PATRIA",
+    "km": 43.2,
+    "sog": 0
+   },
+   {
+    "mmsi": 636016436,
+    "name": "MSC ZLATA R",
+    "km": 44.3,
+    "sog": 0
+   },
+   {
+    "mmsi": 275243000,
+    "name": "LIBAVA",
+    "km": 50.3,
+    "sog": 0
+   }
+  ],
+  "dest_like_butinge": [
+   "DEBUT",
+   "LTBOT",
+   "PILOT BRUNSBUTTEL"
+  ]
  },
  "ships": [
   {
@@ -46,6 +99,31 @@
    "cargo_guess": "jēlnafta (ORLEN Mažeiķu rūpnīcai)",
    "cargo_state": "pilns",
    "cargo_basis": "Būtiņģe ir jēlnaftas terminālis, iegrime 15 m"
+  },
+  {
+   "mmsi": 538006076,
+   "first_seen": "2026-11-30T07:52:31Z",
+   "name": "GH UMEKO",
+   "imo": 9708576,
+   "callsign": "V7JN7",
+   "ais_type": 80,
+   "length": 250,
+   "beam": 44,
+   "destination": "LTBOT",
+   "dest_match": true,
+   "eta": "01.12 19:00 UTC",
+   "draught": 14.5,
+   "static_time": "2026-11-30T07:52:31Z",
+   "status": "ceļā",
+   "dwt": 110000,
+   "dwt_source": "novērtēts",
+   "max_draught": 14.8,
+   "load_pct": 96,
+   "empty_pct": 4,
+   "cargo_t_est": 100600,
+   "cargo_guess": "jēlnafta (ORLEN Mažeiķu rūpnīcai)",
+   "cargo_state": "pilns",
+   "cargo_basis": "Būtiņģe ir jēlnaftas terminālis, iegrime 14.5 m"
   }
  ]
 }
