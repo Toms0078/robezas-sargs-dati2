@@ -1,9 +1,27 @@
 {
- "updatedAt": "2026-12-02T09:08:29Z",
- "checkedAt": "2026-12-02T09:08:29Z",
- "note": "Mūsu reģionā aktīvu trauksmju nav.",
+ "updatedAt": "2026-12-03T11:27:24Z",
+ "checkedAt": "2026-12-03T11:27:24Z",
+ "note": "Aktīvas trauksmes mūsu reģionā: 1.",
  "source": "GitHub Actions + Gemini",
  "alerts": [
+  {
+   "id": "pl-2026-12-03-0819",
+   "cc": "PL",
+   "kind": "air",
+   "level": "red",
+   "status": "active",
+   "start": "2026-12-03T07:19:56Z",
+   "end": null,
+   "areas": [
+    "PL-podkarpackie-jasielski"
+   ],
+   "channel": "siren",
+   "title": "Gaisa trauksme Jaslo apriņķī",
+   "text": "Iedzīvotājiem izsludināta gaisa trauksme, skanējušas sirēnas un izsūtīti brīdinājumi.",
+   "source": "Jaslo4U",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaDBNaUtaRlVOZVRlOHhJa09YdHp6ZExvTl81NFJuWU9kX0h6ZEtwcHlMcDlweHgybmY3LVBEU085YTl4eTRjUmdvUnc5OGFxVjFyNmlwRC1xMXlrMGlSb05RNHFTM3Q3OF8xbjBadWJDVW40YUpRM2Z3U1VmZy0tYVFIVHlQU0VZcDZxOVBTTzF1WXFyQ2E3THVleWlqc2tnZG9r?oc=5",
+   "via": "gemini-fast"
+  },
   {
    "id": "pl-2026-11-29-001",
    "cc": "PL",
@@ -143,24 +161,6 @@
    "via": "gemini-fast"
   },
   {
-   "id": "lv-2026-11-26-0814",
-   "cc": "LV",
-   "kind": "air",
-   "level": "red",
-   "status": "ended",
-   "start": "2026-11-26T05:14:00Z",
-   "end": null,
-   "areas": [
-    "LV"
-   ],
-   "channel": "official",
-   "title": "Latvijā nakts laikā izsludināta gaisa trauksme (beigas nav paziņotas)",
-   "text": "Iedzīvotājiem tika ziņots par gaisa telpas apdraudējumu, sīkāka informācija par drošības pasākumiem pieejama oficiālajos kanālos.",
-   "source": "LSM",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdUZKYXFVb2lQdktsSDRZXzNGUTNFYzRFRG9nZG1TZHI5NGk4NEtzb0hMV0NfTXpnOUZmVkRCM2ZHSk5CQzdqUFVmVmZhZENjOGhrYkZwS0dfYjBBNGhZakxDMWxjTFlWLXIzenNmU0pzaEx5M0U1cmZiNVhWSjgxeTBhNjI0aUlkV3NBaktQb2UtODhnSUYwTmpWZ1J1TUVTSGl5Z3hJUWhfWUlWeGcwbE5R?oc=5",
-   "via": "gemini-fast"
-  },
-  {
    "id": "ru-2026-11-27-0419",
    "cc": "RU",
    "kind": "air",
@@ -179,5 +179,5 @@
    "via": "gemini-fast"
   }
  ],
- "fastCheckedAt": "2026-12-02T09:08:29Z"
+ "fastCheckedAt": "2026-12-03T11:27:24Z"
 }
