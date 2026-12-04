@@ -1,22 +1,41 @@
 {
- "updatedAt": "2026-12-03T11:27:24Z",
- "checkedAt": "2026-12-03T11:27:24Z",
+ "updatedAt": "2026-12-04T07:22:07Z",
+ "checkedAt": "2026-12-04T07:22:07Z",
  "note": "Aktīvas trauksmes mūsu reģionā: 1.",
  "source": "GitHub Actions + Gemini",
  "alerts": [
+  {
+   "id": "pl-2026-12-04-0708",
+   "cc": "PL",
+   "kind": "warning",
+   "level": "yellow",
+   "status": "active",
+   "start": "2026-12-04T06:08:54Z",
+   "end": null,
+   "areas": [
+    "PL-podlaskie",
+    "PL-warminsko-mazurskie"
+   ],
+   "channel": "sms",
+   "title": "Polijā pie Krievijas robežas izsludināts RCB brīdinājums",
+   "text": "Iedzīvotājiem pie Krievijas robežas izsūtīts oficiāls RCB brīdinājums par drošības apdraudējumu.",
+   "source": "Polskie Radio 24",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRl95Q0tjMG1GemhKMW9lcnpzc0toSTY0cVBncHo5N21sdjFyRV9QYWx4RG9CdjVNcnRhUGt3OFlFdWdpRXBabG40bFpfMUlpMHV3QVNFNzRRLUJMSFpHejR5dmN3Q1I3WnBfNlBjc3JhWWRBeU9CcWpidTNIajhZS2RSd1Y?oc=5",
+   "via": "gemini-fast"
+  },
   {
    "id": "pl-2026-12-03-0819",
    "cc": "PL",
    "kind": "air",
    "level": "red",
-   "status": "active",
+   "status": "ended",
    "start": "2026-12-03T07:19:56Z",
    "end": null,
    "areas": [
     "PL-podkarpackie-jasielski"
    ],
    "channel": "siren",
-   "title": "Gaisa trauksme Jaslo apriņķī",
+   "title": "Gaisa trauksme Jaslo apriņķī (beigas nav paziņotas)",
    "text": "Iedzīvotājiem izsludināta gaisa trauksme, skanējušas sirēnas un izsūtīti brīdinājumi.",
    "source": "Jaslo4U",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaDBNaUtaRlVOZVRlOHhJa09YdHp6ZExvTl81NFJuWU9kX0h6ZEtwcHlMcDlweHgybmY3LVBEU085YTl4eTRjUmdvUnc5OGFxVjFyNmlwRC1xMXlrMGlSb05RNHFTM3Q3OF8xbjBadWJDVW40YUpRM2Z3U1VmZy0tYVFIVHlQU0VZcDZxOVBTTzF1WXFyQ2E3THVleWlqc2tnZG9r?oc=5",
@@ -117,67 +136,7 @@
    "source": "МК-Эстония",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HeFJlU1JFMVpMZGtvRWhRUjlmc0lCbHYwZmViNHFnRDVwMDRRX1hsUWlTNVJyOHdEX1c5WGtWWlF0TWR3WU1wOVllVVVLRjJreEhTWTBPUVJsTW9PWjUxNHJESUtHWHFlcmlXNHVBWTduR0ppUjJZdkswVllfNE0?oc=5",
    "via": "gemini-fast"
-  },
-  {
-   "id": "ee-2026-11-27-0446",
-   "cc": "EE",
-   "kind": "air",
-   "level": "red",
-   "status": "ended",
-   "start": "2026-11-27T03:40:00Z",
-   "end": "2026-11-27T04:30:00Z",
-   "areas": [
-    "EE-valga",
-    "EE-voru",
-    "EE-polva",
-    "EE-tartu",
-    "EE-parnu",
-    "EE-viljandi"
-   ],
-   "channel": "official",
-   "title": "Dienvidigaunijā izsludināts un atcelts gaisa telpas apdraudējuma brīdinājums",
-   "text": "Iedzīvotāji tika brīdināti par iespējamu gaisa apdraudējumu, trauksme atcelta pēc aptuveni 50 minūtēm.",
-   "source": "ERR",
-   "url": "https://news.err.ee/1610208679/potential-air-threat-alert-warning-issued-across-south-estonia",
-   "via": "gemini-fast"
-  },
-  {
-   "id": "lv-2026-11-27-0043",
-   "cc": "LV",
-   "kind": "air",
-   "level": "yellow",
-   "status": "ended",
-   "start": "2026-11-27T00:00:00Z",
-   "end": "2026-11-27T00:30:00Z",
-   "areas": [
-    "LV-ludzas",
-    "LV-balvu"
-   ],
-   "channel": "official",
-   "title": "Atcelti gaisa telpas apdraudējuma brīdinājumi Ludzas un Balvu novados",
-   "text": "Nacionālie bruņotie spēki informē, ka trauksme ir beigusies.",
-   "source": "lsm_lv",
-   "url": "https://www.lsm.lv/raksts/zinas/latvija/27.11.2026-atcelti-bridinajumi-par-gaisa-telpas-iespejamo-apdraudejumu-balvu-un-ludzas-novados.a673685/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-   "via": "gemini-fast"
-  },
-  {
-   "id": "ru-2026-11-27-0419",
-   "cc": "RU",
-   "kind": "air",
-   "level": "red",
-   "status": "ended",
-   "start": "2026-11-27T01:19:13Z",
-   "end": null,
-   "areas": [
-    "RU-spb"
-   ],
-   "channel": "official",
-   "title": "Sanktpēterburgā izsludināta bezpilota lidaparātu bīstamība (beigas nav paziņotas)",
-   "text": "Iedzīvotājiem jāievēro drošības pasākumi saistībā ar gaisa telpas apdraudējumu.",
-   "source": "Мойка78.ру",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUHRZdmk2Q05HbWFlWTdGOXdfdGRvY2cwcnFNMXhkc0c2MkVlcnpvd2pWaDVyVHdyZmJCNjVBSl9rQ2NWSTFzaURVeGItWXpHeW5jelhxTEx3RDFic3dKa2ZoZ1dkUUhLRFY0b2VFQ3dRaXJZdm1tMFBFQTNNU3c2b0F6NkVBeld3dUdpeTc4eWkyUQ?oc=5",
-   "via": "gemini-fast"
   }
  ],
- "fastCheckedAt": "2026-12-03T11:27:24Z"
+ "fastCheckedAt": "2026-12-04T07:22:07Z"
 }
