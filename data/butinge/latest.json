@@ -1,17 +1,69 @@
 {
- "updated": "2026-12-04T09:38:34Z",
+ "updated": "2026-12-04T09:53:35Z",
  "buoy": [
   56.062,
   20.958
  ],
  "learned_buoy": null,
- "messages_heard": 1582,
+ "messages_heard": 5243,
  "diag": {
-  "static_msgs": 868,
-  "ships_heard": 714,
-  "within_60km": 0,
-  "nearest": [],
-  "dest_like_butinge": []
+  "static_msgs": 1497,
+  "ships_heard": 2616,
+  "within_60km": 13,
+  "nearest": [
+   {
+    "mmsi": 245618000,
+    "name": "RIO",
+    "km": 38.0,
+    "sog": 0.8
+   },
+   {
+    "mmsi": 277199060,
+    "name": "PATRIA",
+    "km": 43.2,
+    "sog": 0
+   },
+   {
+    "mmsi": 255915817,
+    "name": "MSC DOUALA VIII",
+    "km": 44.5,
+    "sog": 0
+   },
+   {
+    "mmsi": 275243000,
+    "name": "LIBAVA",
+    "km": 50.3,
+    "sog": 0
+   },
+   {
+    "mmsi": 275481000,
+    "name": "AUSMA",
+    "km": 50.5,
+    "sog": 0
+   },
+   {
+    "mmsi": 275340000,
+    "name": "",
+    "km": 50.5,
+    "sog": 0
+   },
+   {
+    "mmsi": 275346000,
+    "name": "LV WARSHIP M-06",
+    "km": 50.5,
+    "sog": 0.1
+   },
+   {
+    "mmsi": 275075160,
+    "name": "BARTA",
+    "km": 50.5,
+    "sog": 0
+   }
+  ],
+  "dest_like_butinge": [
+   "BRUNSBUTTEL",
+   "BUTINGE FOR ORDER"
+  ]
  },
  "ships": [
   {
@@ -48,6 +100,39 @@
    "cargo_basis": "Būtiņģe ir jēlnaftas terminālis, iegrime 14.3 m"
   },
   {
+   "mmsi": 538006608,
+   "first_seen": "2026-12-04T07:23:44Z",
+   "name": "FRONT COUGAR",
+   "imo": 9686649,
+   "callsign": "V7NP6",
+   "ais_type": 80,
+   "length": 250,
+   "beam": 44,
+   "destination": "BUTINGE FOR ORDER",
+   "dest_match": true,
+   "eta": "05.12 18:00 UTC",
+   "draught": 14.4,
+   "static_time": "2026-12-04T09:53:35Z",
+   "lat": 55.27117,
+   "lon": 11.06459,
+   "sog": 12.6,
+   "cog": 155.6,
+   "nav_status": 4,
+   "pos_time": "2026-12-04T09:52:22Z",
+   "last_seen": "2026-12-04T09:53:35Z",
+   "dist_buoy_km": 626.11,
+   "status": "ceļā",
+   "dwt": 110000,
+   "dwt_source": "novērtēts",
+   "max_draught": 14.8,
+   "load_pct": 95,
+   "empty_pct": 5,
+   "cargo_t_est": 99400,
+   "cargo_guess": "jēlnafta (ORLEN Mažeiķu rūpnīcai)",
+   "cargo_state": "pilns",
+   "cargo_basis": "Būtiņģe ir jēlnaftas terminālis, iegrime 14.4 m"
+  },
+  {
    "mmsi": 538006076,
    "first_seen": "2026-11-30T07:52:31Z",
    "name": "GH UMEKO",
@@ -71,47 +156,14 @@
    "cargo_guess": "jēlnafta (ORLEN Mažeiķu rūpnīcai)",
    "cargo_state": "pilns",
    "cargo_basis": "Būtiņģe ir jēlnaftas terminālis, iegrime 14.5 m",
-   "lat": 54.51908,
-   "lon": 11.44098,
-   "sog": 12.7,
-   "cog": 295.8,
+   "lat": 54.63049,
+   "lon": 10.91498,
+   "sog": 12.8,
+   "cog": 300.6,
    "nav_status": 0,
-   "pos_time": "2026-12-04T08:20:54Z",
-   "last_seen": "2026-12-04T08:23:36Z",
-   "dist_buoy_km": 625.95
-  },
-  {
-   "mmsi": 538006608,
-   "first_seen": "2026-12-04T07:23:44Z",
-   "name": "FRONT COUGAR",
-   "imo": 9686649,
-   "callsign": "V7NP6",
-   "ais_type": 80,
-   "length": 250,
-   "beam": 44,
-   "destination": "BUTINGE FOR ORDER",
-   "dest_match": true,
-   "eta": "05.12 18:00 UTC",
-   "draught": 14.4,
-   "static_time": "2026-12-04T08:53:34Z",
-   "lat": 55.36872,
-   "lon": 11.02825,
-   "sog": 11.9,
-   "cog": 161.2,
-   "nav_status": 4,
-   "pos_time": "2026-12-04T09:22:23Z",
-   "last_seen": "2026-12-04T09:23:34Z",
-   "dist_buoy_km": 626.17,
-   "status": "ceļā",
-   "dwt": 110000,
-   "dwt_source": "novērtēts",
-   "max_draught": 14.8,
-   "load_pct": 95,
-   "empty_pct": 5,
-   "cargo_t_est": 99400,
-   "cargo_guess": "jēlnafta (ORLEN Mažeiķu rūpnīcai)",
-   "cargo_state": "pilns",
-   "cargo_basis": "Būtiņģe ir jēlnaftas terminālis, iegrime 14.4 m"
+   "pos_time": "2026-12-04T09:51:54Z",
+   "last_seen": "2026-12-04T09:53:35Z",
+   "dist_buoy_km": 653.99
   },
   {
    "mmsi": 235108533,
