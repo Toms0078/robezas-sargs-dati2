@@ -1,17 +1,69 @@
 {
- "updated": "2026-12-04T12:38:34Z",
+ "updated": "2026-12-04T16:56:04Z",
  "buoy": [
   56.062,
   20.958
  ],
  "learned_buoy": null,
- "messages_heard": 1621,
+ "messages_heard": 5149,
  "diag": {
-  "static_msgs": 875,
-  "ships_heard": 746,
-  "within_60km": 0,
-  "nearest": [],
-  "dest_like_butinge": []
+  "static_msgs": 1564,
+  "ships_heard": 2528,
+  "within_60km": 18,
+  "nearest": [
+   {
+    "mmsi": 277425000,
+    "name": "KLASCO2",
+    "km": 40.1,
+    "sog": 0.1
+   },
+   {
+    "mmsi": 277385000,
+    "name": "KLASCO1",
+    "km": 40.1,
+    "sog": 0
+   },
+   {
+    "mmsi": 277542000,
+    "name": "KLASCO-3",
+    "km": 40.1,
+    "sog": 0
+   },
+   {
+    "mmsi": 257308000,
+    "name": "SILVER CRYSTAL",
+    "km": 40.5,
+    "sog": 0
+   },
+   {
+    "mmsi": 277347000,
+    "name": "NIDA",
+    "km": 40.8,
+    "sog": 0
+   },
+   {
+    "mmsi": 311005700,
+    "name": "MAZOWSZE",
+    "km": 42.0,
+    "sog": 0
+   },
+   {
+    "mmsi": 277297000,
+    "name": "NERINGA",
+    "km": 43.2,
+    "sog": 0
+   },
+   {
+    "mmsi": 255915817,
+    "name": "MSC DOUALA VIII",
+    "km": 44.5,
+    "sog": 0
+   }
+  ],
+  "dest_like_butinge": [
+   "BRUNSBUTTEL OH",
+   "PILOT BRUNSBUTTEL"
+  ]
  },
  "ships": [
   {
@@ -48,6 +100,39 @@
    "cargo_basis": "Būtiņģe ir jēlnaftas terminālis, iegrime 14.3 m"
   },
   {
+   "mmsi": 538006076,
+   "first_seen": "2026-11-30T07:52:31Z",
+   "name": "GH UMEKO",
+   "imo": 9708576,
+   "callsign": "V7JN7",
+   "ais_type": 80,
+   "length": 250,
+   "beam": 44,
+   "destination": "LTBOT",
+   "dest_match": true,
+   "eta": "01.12 19:00 UTC",
+   "draught": 14.5,
+   "static_time": "2026-11-30T07:52:31Z",
+   "status": "ceļā",
+   "dwt": 110000,
+   "dwt_source": "novērtēts",
+   "max_draught": 14.8,
+   "load_pct": 96,
+   "empty_pct": 4,
+   "cargo_t_est": 100600,
+   "cargo_guess": "jēlnafta (ORLEN Mažeiķu rūpnīcai)",
+   "cargo_state": "pilns",
+   "cargo_basis": "Būtiņģe ir jēlnaftas terminālis, iegrime 14.5 m",
+   "lat": 55.90706,
+   "lon": 10.93918,
+   "sog": 12.5,
+   "cog": 38.9,
+   "nav_status": 0,
+   "pos_time": "2026-12-04T16:55:44Z",
+   "last_seen": "2026-12-04T16:56:04Z",
+   "dist_buoy_km": 622.9
+  },
+  {
    "mmsi": 538006608,
    "first_seen": "2026-12-04T07:23:44Z",
    "name": "FRONT COUGAR",
@@ -79,39 +164,6 @@
    "cargo_guess": "jēlnafta (ORLEN Mažeiķu rūpnīcai)",
    "cargo_state": "pilns",
    "cargo_basis": "Būtiņģe ir jēlnaftas terminālis, iegrime 14.4 m"
-  },
-  {
-   "mmsi": 538006076,
-   "first_seen": "2026-11-30T07:52:31Z",
-   "name": "GH UMEKO",
-   "imo": 9708576,
-   "callsign": "V7JN7",
-   "ais_type": 80,
-   "length": 250,
-   "beam": 44,
-   "destination": "LTBOT",
-   "dest_match": true,
-   "eta": "01.12 19:00 UTC",
-   "draught": 14.5,
-   "static_time": "2026-11-30T07:52:31Z",
-   "status": "ceļā",
-   "dwt": 110000,
-   "dwt_source": "novērtēts",
-   "max_draught": 14.8,
-   "load_pct": 96,
-   "empty_pct": 4,
-   "cargo_t_est": 100600,
-   "cargo_guess": "jēlnafta (ORLEN Mažeiķu rūpnīcai)",
-   "cargo_state": "pilns",
-   "cargo_basis": "Būtiņģe ir jēlnaftas terminālis, iegrime 14.5 m",
-   "lat": 54.78481,
-   "lon": 10.82155,
-   "sog": 11.2,
-   "cog": 20.9,
-   "nav_status": 0,
-   "pos_time": "2026-12-04T10:53:24Z",
-   "last_seen": "2026-12-04T10:53:35Z",
-   "dist_buoy_km": 654.58
   },
   {
    "mmsi": 235108533,
