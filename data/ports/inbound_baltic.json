@@ -1,62 +1,21 @@
 {
- "updated": "2026-12-04T22:40:55Z",
- "total": 73,
+ "updated": "2026-12-05T00:54:39Z",
+ "total": 69,
  "by_port": {
-  "Būtiņģe": 2,
-  "Klaipēda": 23,
+  "Būtiņģe": 1,
+  "Klaipēda": 20,
   "Kunda": 3,
   "Liepāja": 3,
   "Muuga": 2,
   "Pērnava": 3,
-  "Rīga": 13,
+  "Rīga": 14,
   "Salacgrīva": 2,
   "Sillamē": 3,
   "Skulte": 2,
   "Tallina": 15,
-  "Ventspils": 2
+  "Ventspils": 1
  },
  "ships": [
-  {
-   "mmsi": 538006076,
-   "first_seen": "2026-11-30T07:52:31Z",
-   "name": "GH UMEKO",
-   "imo": 9708576,
-   "type": "tankkuģis",
-   "ais_type": 80,
-   "length": 250,
-   "draught": 14.5,
-   "destination": "LTBOT",
-   "port_id": "butinge",
-   "port": "Būtiņģe",
-   "eta": "01.12 19:00 UTC",
-   "country": "LT",
-   "dest_pos": [
-    56.06,
-    20.96
-   ],
-   "dwt": 110000,
-   "dwt_source": "novērtēts",
-   "max_draught": 14.8,
-   "load_pct": 96,
-   "empty_pct": 4,
-   "cargo_t_est": 100600,
-   "cargo_guess": "jēlnafta (ORLEN Mažeiķu rūpnīcai)",
-   "cargo_state": "pilns",
-   "cargo_basis": "Būtiņģe ir jēlnaftas terminālis, iegrime 14.5 m",
-   "first_pos": [
-    55.3514,
-    14.5834
-   ],
-   "from_area": "Bornholma",
-   "lat": 55.3514,
-   "lon": 14.5834,
-   "sog": 12.2,
-   "cog": 39.6,
-   "last_seen": "2026-12-04T22:40:55Z",
-   "dist_km": 407,
-   "route_km": 421,
-   "pred_arrival": "2026-12-05T18:55:22Z"
-  },
   {
    "mmsi": 538006608,
    "first_seen": "2026-12-04T07:23:44Z",
@@ -96,7 +55,9 @@
    "cargo_t_est": 99400,
    "cargo_guess": "jēlnafta (ORLEN Mažeiķu rūpnīcai)",
    "cargo_state": "pilns",
-   "cargo_basis": "Būtiņģe ir jēlnaftas terminālis, iegrime 14.4 m"
+   "cargo_basis": "Būtiņģe ir jēlnaftas terminālis, iegrime 14.4 m",
+   "silent_h": 2.2,
+   "pred_route_km": 462
   },
   {
    "mmsi": 212617000,
@@ -159,7 +120,9 @@
    "last_seen": "2026-12-04T22:40:55Z",
    "dist_km": 101,
    "route_km": 132,
-   "pred_arrival": "2026-12-05T07:40:17Z"
+   "pred_arrival": "2026-12-05T07:40:17Z",
+   "silent_h": 2.2,
+   "pred_route_km": 99
   },
   {
    "mmsi": 256882000,
@@ -192,8 +155,8 @@
    "dist_km": 132,
    "route_km": 149,
    "pred_arrival": "2026-12-05T03:26:29Z",
-   "silent_h": 0.5,
-   "pred_route_km": 135
+   "silent_h": 2.7,
+   "pred_route_km": 72
   },
   {
    "mmsi": 255806466,
@@ -226,8 +189,8 @@
    "dist_km": 161,
    "route_km": 174,
    "pred_arrival": "2026-12-05T05:03:10Z",
-   "silent_h": 4.3,
-   "pred_route_km": 104
+   "silent_h": 6.5,
+   "pred_route_km": 68
   },
   {
    "mmsi": 245169000,
@@ -261,88 +224,6 @@
    "route_km": 336
   },
   {
-   "mmsi": 209507000,
-   "first_seen": "2026-12-03T09:46:27Z",
-   "name": "AMARANTH",
-   "imo": 9458028,
-   "type": "tankkuģis",
-   "ais_type": 80,
-   "length": 109,
-   "draught": 6.7,
-   "destination": "LT KLJ",
-   "port_id": "klaipeda",
-   "port": "Klaipēda",
-   "eta": "01.12 09:00 UTC",
-   "country": "LT",
-   "first_pos": [
-    55.6752,
-    15.9646
-   ],
-   "from_area": "Bornholma",
-   "lat": 55.6752,
-   "lon": 15.9646,
-   "sog": 11.7,
-   "cog": 75.8,
-   "last_seen": "2026-12-04T22:40:55Z",
-   "dest_pos": [
-    55.7,
-    21.12
-   ],
-   "dist_km": 323,
-   "route_km": 345,
-   "pred_arrival": "2026-12-05T15:58:51Z",
-   "dwt": 6000,
-   "dwt_source": "novērtēts",
-   "max_draught": 8.5,
-   "load_pct": 61,
-   "empty_pct": 39,
-   "cargo_t_est": 3500,
-   "cargo_guess": "naftas produkti vai ķīmikālijas (mazs piekrastes tankkuģis)",
-   "cargo_state": "daļēji pilns",
-   "cargo_basis": "mazs tankkuģis (109 m), iegrime 6.7 m"
-  },
-  {
-   "mmsi": 255806303,
-   "first_seen": "2026-12-03T09:46:27Z",
-   "name": "ANNETTE ESSBERGER",
-   "imo": 9327059,
-   "type": "tankkuģis",
-   "ais_type": 80,
-   "length": 127,
-   "draught": 8.4,
-   "destination": "BE ANR>LT KLJ",
-   "port_id": "klaipeda",
-   "port": "Klaipēda",
-   "eta": "01.12 16:00 UTC",
-   "country": "LT",
-   "first_pos": [
-    55.6222,
-    15.6357
-   ],
-   "from_area": "Bornholma",
-   "lat": 55.6222,
-   "lon": 15.6357,
-   "sog": 11.3,
-   "cog": 75.9,
-   "last_seen": "2026-12-04T22:40:55Z",
-   "dest_pos": [
-    55.7,
-    21.12
-   ],
-   "dist_km": 344,
-   "route_km": 352,
-   "pred_arrival": "2026-12-05T16:57:29Z",
-   "dwt": 12000,
-   "dwt_source": "novērtēts",
-   "max_draught": 8.5,
-   "load_pct": 98,
-   "empty_pct": 2,
-   "cargo_t_est": 11200,
-   "cargo_guess": "ķīmikālijas vai naftas produkti",
-   "cargo_state": "pilns",
-   "cargo_basis": "nosaukums norāda uz ķīmikāliju tankkuģi, iegrime 8.4 m"
-  },
-  {
    "mmsi": 255806081,
    "first_seen": "2026-12-04T06:53:37Z",
    "name": "MSC AMY",
@@ -373,8 +254,8 @@
    "dist_km": 401,
    "route_km": 623,
    "pred_arrival": "2026-12-06T02:45:19Z",
-   "silent_h": 10.0,
-   "pred_route_km": 459
+   "silent_h": 12.3,
+   "pred_route_km": 423
   },
   {
    "mmsi": 636015990,
@@ -407,8 +288,8 @@
    "dist_km": 416,
    "route_km": 419,
    "pred_arrival": "2026-12-05T14:37:18Z",
-   "silent_h": 3.8,
-   "pred_route_km": 339
+   "silent_h": 6.0,
+   "pred_route_km": 292
   },
   {
    "mmsi": 219115000,
@@ -440,7 +321,9 @@
    "last_seen": "2026-12-04T22:25:55Z",
    "dist_km": 450,
    "route_km": 465,
-   "pred_arrival": "2026-12-05T16:59:34Z"
+   "pred_arrival": "2026-12-05T16:59:34Z",
+   "silent_h": 2.5,
+   "pred_route_km": 403
   },
   {
    "mmsi": 305299000,
@@ -474,47 +357,6 @@
    "route_km": 641
   },
   {
-   "mmsi": 255805760,
-   "first_seen": "2026-12-03T09:46:27Z",
-   "name": "PS HAMBURG",
-   "imo": 9657806,
-   "type": "tankkuģis",
-   "ais_type": 80,
-   "length": 183,
-   "draught": 7.2,
-   "destination": "BEANR>LTKLJ",
-   "port_id": "klaipeda",
-   "port": "Klaipēda",
-   "eta": "01.12 22:00 UTC",
-   "country": "LT",
-   "first_pos": [
-    55.2382,
-    13.0546
-   ],
-   "from_area": "Ēresunds",
-   "lat": 55.2382,
-   "lon": 13.0546,
-   "sog": 14.8,
-   "cog": 97.1,
-   "last_seen": "2026-12-04T22:40:55Z",
-   "dest_pos": [
-    55.7,
-    21.12
-   ],
-   "dist_km": 511,
-   "route_km": 549,
-   "pred_arrival": "2026-12-05T20:28:18Z",
-   "dwt": 35000,
-   "dwt_source": "novērtēts",
-   "max_draught": 10.5,
-   "load_pct": 43,
-   "empty_pct": 57,
-   "cargo_t_est": 14200,
-   "cargo_guess": "naftas produkti: dīzelis, benzīns vai aviodegviela",
-   "cargo_state": "daļēji pilns",
-   "cargo_basis": "produktu tankkuģa izmērs (183 m), iegrime 7.2 m"
-  },
-  {
    "mmsi": 219026522,
    "first_seen": "2026-12-04T10:08:45Z",
    "name": "M/V ULLA",
@@ -545,8 +387,8 @@
    "dist_km": 533,
    "route_km": 539,
    "pred_arrival": "2026-12-06T07:30:11Z",
-   "silent_h": 0.5,
-   "pred_route_km": 531
+   "silent_h": 2.7,
+   "pred_route_km": 495
   },
   {
    "mmsi": 256220000,
@@ -588,8 +430,8 @@
    "dist_km": 544,
    "route_km": 616,
    "pred_arrival": "2026-12-05T03:47:59Z",
-   "silent_h": 34.2,
-   "pred_route_km": 80
+   "silent_h": 36.4,
+   "pred_route_km": 45
   },
   {
    "mmsi": 215936000,
@@ -631,8 +473,8 @@
    "dist_km": 611,
    "route_km": 761,
    "pred_arrival": "2026-12-06T22:13:51Z",
-   "silent_h": 1.5,
-   "pred_route_km": 737
+   "silent_h": 3.7,
+   "pred_route_km": 703
   },
   {
    "mmsi": 255917287,
@@ -665,8 +507,8 @@
    "dist_km": 612,
    "route_km": 636,
    "pred_arrival": "2026-12-05T16:24:13Z",
-   "silent_h": 10.5,
-   "pred_route_km": 399
+   "silent_h": 12.8,
+   "pred_route_km": 348
   },
   {
    "mmsi": 636022047,
@@ -687,18 +529,18 @@
     23.0332
    ],
    "from_area": "Botnijas līcis",
-   "lat": 62.8329,
-   "lon": 20.0956,
+   "lat": 62.4004,
+   "lon": 19.8781,
    "sog": 11.8,
-   "cog": 193.2,
-   "last_seen": "2026-12-04T22:40:55Z",
+   "cog": 195.2,
+   "last_seen": "2026-12-05T00:54:39Z",
    "dest_pos": [
     55.7,
     21.12
    ],
-   "dist_km": 795,
-   "route_km": 851,
-   "pred_arrival": "2026-12-06T17:01:54Z"
+   "dist_km": 748,
+   "route_km": 803,
+   "pred_arrival": "2026-12-06T16:50:32Z"
   },
   {
    "mmsi": 249874000,
@@ -730,7 +572,9 @@
    ],
    "dist_km": 883,
    "route_km": 916,
-   "pred_arrival": "2026-12-06T05:41:58Z"
+   "pred_arrival": "2026-12-06T05:41:58Z",
+   "silent_h": 2.5,
+   "pred_route_km": 844
   },
   {
    "mmsi": 538004890,
@@ -763,8 +607,8 @@
    "dist_km": 1093,
    "route_km": 1128,
    "pred_arrival": "2026-12-06T21:27:19Z",
-   "silent_h": 11.8,
-   "pred_route_km": 901
+   "silent_h": 14.0,
+   "pred_route_km": 858
   },
   {
    "mmsi": 636025010,
@@ -797,8 +641,8 @@
    "dist_km": 9962,
    "route_km": 12645,
    "pred_arrival": "2026-12-26T20:09:04Z",
-   "silent_h": 239.6,
-   "pred_route_km": 8685
+   "silent_h": 241.9,
+   "pred_route_km": 8648
   },
   {
    "mmsi": 219551000,
@@ -876,18 +720,18 @@
     25.4031
    ],
    "from_area": "Botnijas līcis",
-   "lat": 63.5606,
-   "lon": 20.8942,
-   "sog": 10.9,
-   "cog": 248.6,
-   "last_seen": "2026-12-04T22:40:55Z",
+   "lat": 63.2515,
+   "lon": 20.406,
+   "sog": 11.0,
+   "cog": 193.8,
+   "last_seen": "2026-12-05T00:54:39Z",
    "dest_pos": [
     59.52,
     26.53
    ],
-   "dist_km": 539,
-   "route_km": 884,
-   "pred_arrival": "2026-12-06T22:17:06Z"
+   "dist_km": 527,
+   "route_km": 846,
+   "pred_arrival": "2026-12-06T22:03:22Z"
   },
   {
    "mmsi": 305466000,
@@ -919,7 +763,9 @@
    ],
    "dist_km": 732,
    "route_km": 926,
-   "pred_arrival": "2026-12-07T00:45:47Z"
+   "pred_arrival": "2026-12-07T00:45:47Z",
+   "silent_h": 2.5,
+   "pred_route_km": 881
   },
   {
    "mmsi": 210547000,
@@ -970,7 +816,9 @@
    "last_seen": "2026-12-04T22:40:55Z",
    "dist_km": 163,
    "route_km": 267,
-   "pred_arrival": "2026-12-05T13:04:30Z"
+   "pred_arrival": "2026-12-05T13:04:30Z",
+   "silent_h": 2.2,
+   "pred_route_km": 226
   },
   {
    "mmsi": 210090000,
@@ -1041,18 +889,18 @@
     22.0338
    ],
    "from_area": "Somu līcis",
-   "lat": 60.1476,
-   "lon": 22.1439,
+   "lat": 59.8899,
+   "lon": 22.4563,
    "sog": 10.3,
-   "cog": 163.4,
-   "last_seen": "2026-12-04T22:40:55Z",
+   "cog": 60.1,
+   "last_seen": "2026-12-05T00:54:39Z",
    "dest_pos": [
     59.5,
     24.95
    ],
-   "dist_km": 173,
-   "route_km": 187,
-   "pred_arrival": "2026-12-05T09:19:35Z"
+   "dist_km": 146,
+   "route_km": 156,
+   "pred_arrival": "2026-12-05T09:49:07Z"
   },
   {
    "mmsi": 246855000,
@@ -1084,7 +932,9 @@
    ],
    "dist_km": 1349,
    "route_km": 1476,
-   "pred_arrival": "2026-12-09T04:20:20Z"
+   "pred_arrival": "2026-12-09T04:20:20Z",
+   "silent_h": 2.5,
+   "pred_route_km": 1440
   },
   {
    "mmsi": 244010873,
@@ -1117,8 +967,8 @@
    "dist_km": 322,
    "route_km": 373,
    "pred_arrival": "2026-12-05T09:54:44Z",
-   "silent_h": 12.5,
-   "pred_route_km": 176
+   "silent_h": 14.8,
+   "pred_route_km": 141
   },
   {
    "mmsi": 255806250,
@@ -1151,8 +1001,8 @@
    "dist_km": 370,
    "route_km": 691,
    "pred_arrival": "2026-12-05T07:02:40Z",
-   "silent_h": 33.9,
-   "pred_route_km": 137
+   "silent_h": 36.1,
+   "pred_route_km": 100
   },
   {
    "mmsi": 255802870,
@@ -1192,17 +1042,17 @@
     25.5541
    ],
    "from_area": "Somu līcis",
-   "lat": 59.7994,
-   "lon": 24.5673,
-   "sog": 12.8,
-   "cog": 257.0,
-   "last_seen": "2026-12-04T22:40:55Z",
+   "lat": 59.678,
+   "lon": 23.6523,
+   "sog": 12.6,
+   "cog": 255.0,
+   "last_seen": "2026-12-05T00:54:39Z",
    "dest_pos": [
     57.05,
     24.03
    ],
-   "dist_km": 307,
-   "route_km": 751,
+   "dist_km": 293,
+   "route_km": 692,
    "dwt": 12000,
    "dwt_source": "novērtēts",
    "max_draught": 8.5,
@@ -1212,7 +1062,7 @@
    "cargo_guess": "naftas produkti: dīzelis, benzīns vai aviodegviela",
    "cargo_state": "pilns",
    "cargo_basis": "produktu tankkuģa izmērs (130 m), iegrime 8.2 m",
-   "pred_arrival": "2026-12-06T09:07:06Z"
+   "pred_arrival": "2026-12-06T09:07:46Z"
   },
   {
    "mmsi": 210332000,
@@ -1245,8 +1095,8 @@
    "dist_km": 309,
    "route_km": 448,
    "pred_arrival": "2026-12-05T02:48:04Z",
-   "silent_h": 12.5,
-   "pred_route_km": 111
+   "silent_h": 14.8,
+   "pred_route_km": 51
   },
   {
    "mmsi": 305342000,
@@ -1298,18 +1148,18 @@
     21.3842
    ],
    "from_area": "Botnijas jūra",
-   "lat": 61.5323,
-   "lon": 21.1463,
-   "sog": 10.1,
-   "cog": 222.8,
-   "last_seen": "2026-12-04T22:40:55Z",
+   "lat": 61.2416,
+   "lon": 20.6154,
+   "sog": 10.4,
+   "cog": 220.9,
+   "last_seen": "2026-12-05T00:54:39Z",
    "dest_pos": [
     57.05,
     24.03
    ],
-   "dist_km": 524,
-   "route_km": 787,
-   "pred_arrival": "2026-12-06T20:25:45Z"
+   "dist_km": 505,
+   "route_km": 747,
+   "pred_arrival": "2026-12-06T19:02:38Z"
   },
   {
    "mmsi": 352002064,
@@ -1330,18 +1180,18 @@
     20.3447
    ],
    "from_area": "Botnijas līcis",
-   "lat": 61.9705,
-   "lon": 19.6652,
-   "sog": 12.0,
-   "cog": 193.5,
-   "last_seen": "2026-12-04T22:40:55Z",
+   "lat": 61.5341,
+   "lon": 19.464,
+   "sog": 11.9,
+   "cog": 193.1,
+   "last_seen": "2026-12-05T00:54:39Z",
    "dest_pos": [
     57.05,
     24.03
    ],
-   "dist_km": 600,
-   "route_km": 817,
-   "pred_arrival": "2026-12-06T14:39:08Z"
+   "dist_km": 562,
+   "route_km": 769,
+   "pred_arrival": "2026-12-06T14:48:59Z"
   },
   {
    "mmsi": 255916021,
@@ -1374,8 +1224,8 @@
    "dist_km": 685,
    "route_km": 821,
    "pred_arrival": "2026-12-06T17:59:31Z",
-   "silent_h": 0.5,
-   "pred_route_km": 812
+   "silent_h": 2.7,
+   "pred_route_km": 770
   },
   {
    "mmsi": 304220000,
@@ -1407,7 +1257,9 @@
    ],
    "dist_km": 710,
    "route_km": 939,
-   "pred_arrival": "2026-12-06T23:13:32Z"
+   "pred_arrival": "2026-12-06T23:13:32Z",
+   "silent_h": 2.5,
+   "pred_route_km": 892
   },
   {
    "mmsi": 255915970,
@@ -1440,8 +1292,8 @@
    "dist_km": 718,
    "route_km": 878,
    "pred_arrival": "2026-12-06T19:07:09Z",
-   "silent_h": 0.8,
-   "pred_route_km": 863
+   "silent_h": 3.0,
+   "pred_route_km": 820
   },
   {
    "mmsi": 255802490,
@@ -1474,8 +1326,8 @@
    "dist_km": 721,
    "route_km": 996,
    "pred_arrival": "2026-12-05T05:32:11Z",
-   "silent_h": 61.9,
-   "pred_route_km": 99
+   "silent_h": 64.2,
+   "pred_route_km": 67
   },
   {
    "mmsi": 244110824,
@@ -1507,7 +1359,9 @@
    ],
    "dist_km": 1342,
    "route_km": 1522,
-   "pred_arrival": "2026-12-08T18:47:51Z"
+   "pred_arrival": "2026-12-08T18:47:51Z",
+   "silent_h": 2.2,
+   "pred_route_km": 1486
   },
   {
    "mmsi": 636017417,
@@ -1590,6 +1444,25 @@
    ]
   },
   {
+   "mmsi": 354537000,
+   "first_seen": "2026-12-05T00:54:39Z",
+   "name": "MSC MANDY III",
+   "imo": 8918966,
+   "type": "kravas kuģis",
+   "ais_type": 70,
+   "length": 237,
+   "draught": 10.5,
+   "destination": "RULED->LVRIX",
+   "port_id": "riga",
+   "port": "Rīga",
+   "eta": "05.12 06:00 UTC",
+   "country": "LV",
+   "dest_pos": [
+    57.05,
+    24.03
+   ]
+  },
+  {
    "mmsi": 255802660,
    "first_seen": "2026-12-03T09:46:27Z",
    "name": "ESTLAND",
@@ -1620,8 +1493,8 @@
    "dist_km": 156,
    "route_km": 683,
    "pred_arrival": "2026-12-05T21:11:40Z",
-   "silent_h": 12.0,
-   "pred_route_km": 445
+   "silent_h": 14.3,
+   "pred_route_km": 401
   },
   {
    "mmsi": 255805882,
@@ -1654,8 +1527,8 @@
    "dist_km": 223,
    "route_km": 737,
    "pred_arrival": "2026-12-05T10:20:02Z",
-   "silent_h": 33.9,
-   "pred_route_km": 189
+   "silent_h": 36.1,
+   "pred_route_km": 153
   },
   {
    "mmsi": 273279660,
@@ -1680,14 +1553,14 @@
    "lon": 11.8255,
    "sog": 13.6,
    "cog": 94.8,
-   "last_seen": "2026-12-04T22:40:55Z",
+   "last_seen": "2026-12-05T00:54:39Z",
    "dest_pos": [
     59.41,
     27.74
    ],
    "dist_km": 1110,
    "route_km": 1234,
-   "pred_arrival": "2026-12-07T03:54:52Z",
+   "pred_arrival": "2026-12-07T06:08:36Z",
    "dwt": 110000,
    "dwt_source": "novērtēts",
    "max_draught": 14.8,
@@ -1729,8 +1602,8 @@
    "dist_km": 1125,
    "route_km": 1705,
    "pred_arrival": "2026-12-09T03:10:27Z",
-   "silent_h": 3.8,
-   "pred_route_km": 1644
+   "silent_h": 6.0,
+   "pred_route_km": 1607
   },
   {
    "mmsi": 268256004,
@@ -1763,8 +1636,8 @@
    "dist_km": 1478,
    "route_km": 1683,
    "pred_arrival": "2026-12-07T18:31:58Z",
-   "silent_h": 11.8,
-   "pred_route_km": 1434
+   "silent_h": 14.0,
+   "pred_route_km": 1386
   },
   {
    "mmsi": 255806245,
@@ -1789,7 +1662,7 @@
    "lon": 26.9739,
    "sog": 0.0,
    "cog": 341.8,
-   "last_seen": "2026-12-04T22:40:55Z",
+   "last_seen": "2026-12-05T00:54:39Z",
    "dest_pos": [
     57.31,
     24.4
@@ -1844,11 +1717,11 @@
     20.0355
    ],
    "from_area": "Ālandu jūra",
-   "lat": 59.4863,
-   "lon": 24.5179,
-   "sog": 0.0,
-   "cog": 24.5,
-   "last_seen": "2026-12-04T22:40:55Z",
+   "lat": 59.4868,
+   "lon": 24.5182,
+   "sog": 0.6,
+   "cog": 9.3,
+   "last_seen": "2026-12-05T00:54:39Z",
    "dest_pos": [
     59.45,
     24.77
@@ -1886,11 +1759,11 @@
     21.6123
    ],
    "from_area": "Somu līcis",
-   "lat": 59.8738,
-   "lon": 26.0144,
-   "sog": 0.1,
-   "cog": 184.7,
-   "last_seen": "2026-12-04T22:40:55Z",
+   "lat": 59.874,
+   "lon": 26.0145,
+   "sog": 0.0,
+   "cog": 177.4,
+   "last_seen": "2026-12-05T00:54:39Z",
    "dest_pos": [
     59.45,
     24.77
@@ -1937,7 +1810,9 @@
    ],
    "dist_km": 405,
    "route_km": 578,
-   "pred_arrival": "2026-12-06T03:26:35Z"
+   "pred_arrival": "2026-12-06T03:26:35Z",
+   "silent_h": 2.5,
+   "pred_route_km": 529
   },
   {
    "mmsi": 314001160,
@@ -1962,14 +1837,14 @@
    "lon": 16.0795,
    "sog": 12.5,
    "cog": 72.4,
-   "last_seen": "2026-12-04T22:40:55Z",
+   "last_seen": "2026-12-05T00:54:39Z",
    "dest_pos": [
     59.45,
     24.77
    ],
    "dist_km": 663,
    "route_km": 767,
-   "pred_arrival": "2026-12-06T10:41:36Z",
+   "pred_arrival": "2026-12-06T12:55:20Z",
    "dwt": 35000,
    "dwt_source": "novērtēts",
    "max_draught": 10.5,
@@ -2003,14 +1878,14 @@
    "lon": 16.0257,
    "sog": 14.0,
    "cog": 75.1,
-   "last_seen": "2026-12-04T22:40:55Z",
+   "last_seen": "2026-12-05T00:54:39Z",
    "dest_pos": [
     59.45,
     24.77
    ],
    "dist_km": 667,
    "route_km": 765,
-   "pred_arrival": "2026-12-06T06:44:01Z",
+   "pred_arrival": "2026-12-06T08:57:45Z",
    "dwt": 110000,
    "dwt_source": "novērtēts",
    "max_draught": 14.8,
@@ -2052,8 +1927,8 @@
    "dist_km": 745,
    "route_km": 820,
    "pred_arrival": "2026-12-06T12:28:38Z",
-   "silent_h": 3.0,
-   "pred_route_km": 760
+   "silent_h": 5.2,
+   "pred_route_km": 715
   },
   {
    "mmsi": 249796000,
@@ -2085,7 +1960,9 @@
    ],
    "dist_km": 803,
    "route_km": 877,
-   "pred_arrival": "2026-12-06T15:57:16Z"
+   "pred_arrival": "2026-12-06T15:57:16Z",
+   "silent_h": 2.5,
+   "pred_route_km": 825
   },
   {
    "mmsi": 538010264,
@@ -2118,8 +1995,8 @@
    "dist_km": 810,
    "route_km": 1146,
    "pred_arrival": "2026-12-07T02:30:39Z",
-   "silent_h": 3.8,
-   "pred_route_km": 1069
+   "silent_h": 6.0,
+   "pred_route_km": 1023
   },
   {
    "mmsi": 577247000,
@@ -2152,8 +2029,8 @@
    "dist_km": 862,
    "route_km": 1280,
    "pred_arrival": "2026-12-08T11:33:21Z",
-   "silent_h": 0.5,
-   "pred_route_km": 1273
+   "silent_h": 2.7,
+   "pred_route_km": 1239
   },
   {
    "mmsi": 341493001,
@@ -2185,7 +2062,9 @@
    ],
    "dist_km": 914,
    "route_km": 1079,
-   "pred_arrival": "2026-12-07T23:14:06Z"
+   "pred_arrival": "2026-12-07T23:14:06Z",
+   "silent_h": 2.5,
+   "pred_route_km": 1042
   },
   {
    "mmsi": 352007083,
@@ -2218,8 +2097,8 @@
    "dist_km": 1005,
    "route_km": 1474,
    "pred_arrival": "2026-12-07T10:33:19Z",
-   "silent_h": 3.8,
-   "pred_route_km": 1387
+   "silent_h": 6.0,
+   "pred_route_km": 1336
   },
   {
    "mmsi": 352002086,
@@ -2252,8 +2131,8 @@
    "dist_km": 1672,
    "route_km": 1810,
    "pred_arrival": "2026-12-09T01:35:26Z",
-   "silent_h": 2.3,
-   "pred_route_km": 1770
+   "silent_h": 4.5,
+   "pred_route_km": 1730
   },
   {
    "mmsi": 511101557,
@@ -2295,8 +2174,8 @@
    "cargo_state": "daļēji pilns",
    "cargo_basis": "produktu tankkuģa izmērs (184 m), iegrime 8 m",
    "pred_arrival": "2026-12-07T19:54:55Z",
-   "silent_h": 3.8,
-   "pred_route_km": 1840
+   "silent_h": 6.0,
+   "pred_route_km": 1781
   },
   {
    "mmsi": 352002322,
@@ -2329,8 +2208,8 @@
    "dist_km": 3326,
    "route_km": 3641,
    "pred_arrival": "2026-12-11T14:50:17Z",
-   "silent_h": 0.5,
-   "pred_route_km": 3629
+   "silent_h": 2.7,
+   "pred_route_km": 3579
   },
   {
    "mmsi": 538012737,
@@ -2400,133 +2279,11 @@
    "cargo_guess": "naftas produkti: dīzelis, benzīns vai aviodegviela",
    "cargo_state": "daļēji pilns",
    "cargo_basis": "produktu tankkuģa izmērs (123 m), iegrime 5.3 m",
-   "silent_h": 13.0,
-   "pred_route_km": 69
-  },
-  {
-   "mmsi": 256550000,
-   "first_seen": "2026-12-03T09:46:27Z",
-   "name": "AGIOS GERASIMOS",
-   "imo": 9693056,
-   "type": "tankkuģis",
-   "ais_type": 80,
-   "length": 250,
-   "draught": 7.0,
-   "destination": "LV VNT",
-   "port_id": "ventspils",
-   "port": "Ventspils",
-   "eta": "01.12 16:00 UTC",
-   "country": "LV",
-   "first_pos": [
-    55.998,
-    16.6235
-   ],
-   "from_area": "Bornholma",
-   "lat": 55.998,
-   "lon": 16.6235,
-   "sog": 12.7,
-   "cog": 59.1,
-   "last_seen": "2026-12-04T22:40:55Z",
-   "dest_pos": [
-    57.4,
-    21.55
-   ],
-   "dist_km": 339,
-   "route_km": 388,
-   "pred_arrival": "2026-12-05T16:35:58Z",
-   "dwt": 110000,
-   "dwt_source": "novērtēts",
-   "max_draught": 14.8,
-   "load_pct": 4,
-   "empty_pct": 96,
-   "cargo_t_est": 4400,
-   "cargo_guess": "visticamāk jēlnafta",
-   "cargo_state": "tukšs / balastā — brauc iekraut",
-   "cargo_basis": "liels tankkuģis (250 m, Aframax+), iegrime 7.0 m"
+   "silent_h": 15.3,
+   "pred_route_km": 32
   }
  ],
  "arrived": [
-  {
-   "time": "2026-12-04T21:10:54Z",
-   "name": "ELBWIND",
-   "imo": 9483334,
-   "port": "Tallina",
-   "type": "kravas kuģis",
-   "draught": 6.0,
-   "how": "AIS"
-  },
-  {
-   "time": "2026-12-04T21:10:54Z",
-   "name": "MISJE KANDY",
-   "imo": 1049754,
-   "port": "Muuga",
-   "type": "kravas kuģis",
-   "draught": 4.3,
-   "how": "AIS"
-  },
-  {
-   "time": "2026-12-04T21:10:54Z",
-   "name": "ORIOLE",
-   "imo": 9547570,
-   "port": "Paldiski",
-   "type": "tankkuģis",
-   "draught": 6.0,
-   "how": "AIS"
-  },
-  {
-   "time": "2026-12-04T21:10:54Z",
-   "name": "ADALADY",
-   "imo": 9664160,
-   "port": "Klaipēda",
-   "type": "kravas kuģis",
-   "draught": 8.5,
-   "how": "AIS"
-  },
-  {
-   "time": "2026-12-04T21:25:54Z",
-   "name": "SWE-FREIGHTER",
-   "imo": 9194098,
-   "port": "Kunda",
-   "type": "kravas kuģis",
-   "draught": 6.1,
-   "how": "AIS"
-  },
-  {
-   "time": "2026-12-04T21:25:54Z",
-   "name": "ZIRCONE",
-   "imo": 9010929,
-   "port": "Tallina",
-   "type": "tankkuģis",
-   "draught": 5.0,
-   "how": "AIS"
-  },
-  {
-   "time": "2026-12-04T21:25:54Z",
-   "name": "MARIE LEHMANN",
-   "imo": 9728772,
-   "port": "Tallina",
-   "type": "kravas kuģis",
-   "draught": 5.9,
-   "how": "AIS"
-  },
-  {
-   "time": "2026-12-04T21:25:54Z",
-   "name": "ARNEBORG",
-   "imo": 9333539,
-   "port": "Tallina",
-   "type": "kravas kuģis",
-   "draught": 6.0,
-   "how": "AIS"
-  },
-  {
-   "time": "2026-12-04T21:25:54Z",
-   "name": "MISJE KANDY",
-   "imo": 1049754,
-   "port": "Muuga",
-   "type": "kravas kuģis",
-   "draught": 4.3,
-   "how": "AIS"
-  },
   {
    "time": "2026-12-04T21:25:54Z",
    "name": "ORIOLE",
@@ -2984,6 +2741,87 @@
    "port": "Muuga",
    "type": "kravas kuģis",
    "draught": 5.9,
+   "how": "AIS"
+  },
+  {
+   "time": "2026-12-05T00:54:39Z",
+   "name": "ZIRCONE",
+   "imo": 9010929,
+   "port": "Tallina",
+   "type": "tankkuģis",
+   "draught": 5.0,
+   "how": "AIS"
+  },
+  {
+   "time": "2026-12-05T00:54:39Z",
+   "name": "MARIE LEHMANN",
+   "imo": 9728772,
+   "port": "Tallina",
+   "type": "kravas kuģis",
+   "draught": 5.9,
+   "how": "AIS"
+  },
+  {
+   "time": "2026-12-05T00:54:39Z",
+   "name": "ARNEBORG",
+   "imo": 9333539,
+   "port": "Tallina",
+   "type": "kravas kuģis",
+   "draught": 6.0,
+   "how": "AIS"
+  },
+  {
+   "time": "2026-12-05T00:54:39Z",
+   "name": "LINK SUN",
+   "imo": 8805597,
+   "port": "Muuga",
+   "type": "kravas kuģis",
+   "draught": 5.4,
+   "how": "AIS"
+  },
+  {
+   "time": "2026-12-05T00:54:39Z",
+   "name": "ANNIKA",
+   "imo": 9000833,
+   "port": "Muuga",
+   "type": "kravas kuģis",
+   "draught": 5.9,
+   "how": "AIS"
+  },
+  {
+   "time": "2026-12-05T00:54:39Z",
+   "name": "MISJE KANDY",
+   "imo": 1049754,
+   "port": "Muuga",
+   "type": "kravas kuģis",
+   "draught": 4.3,
+   "how": "AIS"
+  },
+  {
+   "time": "2026-12-05T00:54:39Z",
+   "name": "ORIOLE",
+   "imo": 9547570,
+   "port": "Paldiski",
+   "type": "tankkuģis",
+   "draught": 6.0,
+   "how": "AIS"
+  },
+  {
+   "time": "2026-12-05T00:54:39Z",
+   "name": "RIX BAY",
+   "imo": 9017410,
+   "port": "Kunda",
+   "type": "kravas kuģis",
+   "draught": 3.8,
+   "how": "AIS"
+  },
+  {
+   "time": "2026-12-05T00:54:39Z",
+   "name": "ELBWIND",
+   "imo": 9483334,
+   "port": "Tallina",
+   "type": "kravas kuģis",
+   "draught": 6.0,
    "how": "AIS"
   }
  ]
