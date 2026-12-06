@@ -1,22 +1,43 @@
 {
- "updatedAt": "2026-12-06T02:37:44Z",
- "checkedAt": "2026-12-06T02:37:44Z",
- "note": "Aktīvas trauksmes mūsu reģionā: 1.",
+ "updatedAt": "2026-12-06T10:52:27Z",
+ "checkedAt": "2026-12-06T10:52:27Z",
+ "note": "Mūsu reģionā aktīvu trauksmju nav.",
  "source": "GitHub Actions + Gemini",
  "alerts": [
+  {
+   "id": "lv-2026-12-06-0931",
+   "cc": "LV",
+   "kind": "air",
+   "level": "red",
+   "status": "ended",
+   "start": "2026-12-06T07:31:46Z",
+   "end": "2026-12-06T07:31:46Z",
+   "areas": [
+    "LV-balvu",
+    "LV-ludzas",
+    "LV-pils-rezekne",
+    "LV-rezeknes"
+   ],
+   "channel": "official",
+   "title": "Latgalē atcelta gaisa trauksme",
+   "text": "Gaisa trauksme Latgales reģionā ir beigusies.",
+   "source": "Latvian Public Media",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeE1hWXBubjE0Q0VQRER1ZnpnSEc3MXNUWGNXZnhNT24xNTJrejh1WHlma1FtY3RVaWc0bXBKV0I3Y3JOQmJfamNmYTBobDFhNVZZeHZHUFJiRV9rWHpMdHRWM3ZpLU1md2FoQnpSSklfdlhucU9EbmU4NWxXQzF3UkhmdXRYVGZlSmhzcU9YTjlqRjlMTmY2TUs0RkZtUGJFWlV0eVVsRGJwdE52M3c?oc=5",
+   "via": "gemini-fast"
+  },
   {
    "id": "pl-2026-12-05-2255",
    "cc": "PL",
    "kind": "air",
    "level": "red",
-   "status": "active",
+   "status": "ended",
    "start": "2026-12-05T21:55:19Z",
    "end": null,
    "areas": [
     "PL-mazowieckie"
    ],
    "channel": "sms",
-   "title": "Polijā Mazovijas vojevodistē izsludināta gaisa trauksme",
+   "title": "Polijā Mazovijas vojevodistē izsludināta gaisa trauksme (beigas nav paziņotas)",
    "text": "Iedzīvotājiem dots rīkojums atrast drošu vietu sakarā ar gaisa uzbrukuma draudiem.",
    "source": "Warszawa w Pigułce",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOEo3TDFDMldRVTdDeEJHc0c5YXEyYTNRWUMycGtPd2lwZmJFTHF5aU10bFpYNE13NGRSNnZxcTI2ZUZCT0hZNlNpcWo3NmF0QzlmTnFSbUQzRjhWckRYZkNQLU51RUpHRkNwakF1WC1JblVQZVdMU3N4OTBzS1FhYm9OdlRQNlNINVhWY3FMM2xWdnNHRUkySzhZVW5lb0pfV3ZvakpaNXJ5Q2ZyRHhTdHJ4aUg5dVpuMFcwaUJFbjN4TGZUUmVHMS1XMXM1YlJD?oc=5",
@@ -149,25 +170,7 @@
    "source": "RMF24",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMGpWblVzTVVXYW4wbU9SRWxDMmp0SlRxYnU4MTAzZUd3aHZROXA0dUVUYkJNWW1pTlJEajVZRWNwVWJlMVR4RUZnbHZVTlVnam1NcjZrUFgzU2RwZFRvS3BxdjJ1WFA0bmpxX2VIMVV0aWxJbzBVbHA3bzRTbWpCdmt2ZC1PcEpBU2tIekllU1lXS1BGQUNGOU5JS2tsYlExdXNYNmVOMEF2cFMzSlZmM09ESFQ?oc=5",
    "via": "gemini-fast"
-  },
-  {
-   "id": "lv-2026-11-29-001",
-   "cc": "LV",
-   "kind": "warning",
-   "level": "yellow",
-   "status": "ended",
-   "start": "2026-11-29T00:00:00Z",
-   "end": "2026-11-29T10:44:34Z",
-   "areas": [
-    "LV"
-   ],
-   "channel": "official",
-   "title": "Latvijas austrumos beidzies iespējamais gaisa telpas apdraudējums.",
-   "text": "Situācija ir normalizējusies, apdraudējums vairs nepastāv.",
-   "source": "LSM",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS3d5LTVSM2g4Y0NfeExieC1GM3BOX1pHeVB2bjh4QzRsd2dNeFRvRW1YaEMyRkZLOTBJdzRmVmdsNGoySl9GeEN0UGNFQkNTc0xYODgxZU01ejcxbFc0N2xGR2J2WVZHR0V3U2o1S1lpZFdMemF0UHBhU2dMVVBqMUgxTzQ5NDVLeE5Ydm9ZOE5jeWVaXzJNUmxKOHVMZXNmVllHVVlCTDVQbjdudVo5Yw?oc=5",
-   "via": "gemini-fast"
   }
  ],
- "fastCheckedAt": "2026-12-06T02:37:44Z"
+ "fastCheckedAt": "2026-12-06T10:52:27Z"
 }
