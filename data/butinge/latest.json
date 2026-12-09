@@ -1,44 +1,50 @@
 {
- "updated": "2026-12-09T07:29:49Z",
+ "updated": "2026-12-09T07:44:48Z",
  "buoy": [
   56.062,
   20.958
  ],
  "learned_buoy": null,
- "messages_heard": 4321,
+ "messages_heard": 4604,
  "diag": {
-  "static_msgs": 1304,
-  "ships_heard": 2164,
+  "static_msgs": 1351,
+  "ships_heard": 2323,
   "within_60km": 14,
   "nearest": [
+   {
+    "mmsi": 215903000,
+    "name": "AVENIR ASCENSION",
+    "km": 38.5,
+    "sog": 0.1
+   },
+   {
+    "mmsi": 277542000,
+    "name": "KLASCO-3",
+    "km": 40.2,
+    "sog": 5.9
+   },
    {
     "mmsi": 244850205,
     "name": "BOMMEL",
     "km": 40.3,
-    "sog": 0.2
-   },
-   {
-    "mmsi": 277297000,
-    "name": "NERINGA",
-    "km": 43.2,
     "sog": 0
    },
    {
-    "mmsi": 245122000,
-    "name": "SAND FULMAR",
-    "km": 43.6,
+    "mmsi": 257606500,
+    "name": "",
+    "km": 50.3,
     "sog": 0
-   },
-   {
-    "mmsi": 277585000,
-    "name": "TAK-9",
-    "km": 43.9,
-    "sog": 8.8
    },
    {
     "mmsi": 275243000,
     "name": "LIBAVA",
     "km": 50.3,
+    "sog": 0
+   },
+   {
+    "mmsi": 275442000,
+    "name": "LIVA",
+    "km": 50.5,
     "sog": 0
    },
    {
@@ -48,21 +54,49 @@
     "sog": 0
    },
    {
-    "mmsi": 275340000,
-    "name": "",
-    "km": 50.5,
+    "mmsi": 275041216,
+    "name": "SILJE",
+    "km": 50.7,
     "sog": 0
-   },
-   {
-    "mmsi": 275481000,
-    "name": "AUSMA",
-    "km": 50.6,
-    "sog": 7.9
    }
   ],
   "dest_like_butinge": [
    "BRUNSBUTTEL"
   ]
  },
- "ships": []
+ "ships": [
+  {
+   "mmsi": 215903000,
+   "first_seen": "2026-12-09T07:44:48Z",
+   "name": "AVENIR ASCENSION",
+   "imo": 9868974,
+   "callsign": "9HA5363",
+   "ais_type": 84,
+   "length": 116,
+   "beam": 19,
+   "destination": "LTKLJ",
+   "dest_match": false,
+   "eta": "07.12 12:00 UTC",
+   "draught": 6.1,
+   "static_time": "2026-12-09T07:44:48Z",
+   "lat": 55.72504,
+   "lon": 21.09772,
+   "sog": 0.1,
+   "cog": 338.9,
+   "nav_status": 0,
+   "pos_time": "2026-12-09T07:42:57Z",
+   "last_seen": "2026-12-09T07:44:48Z",
+   "dist_buoy_km": 38.47,
+   "status": "gaida",
+   "dwt": 12000,
+   "dwt_source": "novērtēts",
+   "max_draught": 8.5,
+   "load_pct": 49,
+   "empty_pct": 51,
+   "cargo_t_est": 5500,
+   "cargo_guess": "naftas produkti vai ķīmikālijas (mazs piekrastes tankkuģis)",
+   "cargo_state": "daļēji pilns",
+   "cargo_basis": "mazs tankkuģis (116 m), iegrime 6.1 m"
+  }
+ ]
 }
