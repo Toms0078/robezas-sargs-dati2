@@ -34,4 +34,4 @@ Traceback (most recent call last):
           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/runner/work/robezas-sargs-dati2/robezas-sargs-dati2/terminals.py", line 63, in call
     raise RuntimeError(f"HTTP {e.code}: {msg}")
-RuntimeError: HTTP 404: {"statusCode":404,"error":"Not Found","messages":[{"title":"Not Found","detail":"Request failed with status code 404","metadata":{}}]}
+RuntimeError: HTTP 404: {"statusCode":404,"error":"Not Found","messages":[{"title":"Not Found","detail":"Dataset with id public-global-port-visits-c2-events:latest not found","metadata":{}}]}
