@@ -1,13 +1,13 @@
 {
-  "run_at": "2026-12-18T09:41:33+00:00",
+  "run_at": "2026-12-19T21:23:33+00:00",
   "sources": {
     "adv_CA": {
       "countries": 9,
       "ok": true
     },
     "adv_DE": {
-      "countries": 9,
-      "ok": true
+      "error": "400 Client Error: Bad Request for url: https://www.auswaertiges-amt.de/.enodia/challenge?redirect=%2Fopendata%2Ftravelwarning",
+      "ok": false
     },
     "adv_UK": {
       "countries": 9,
@@ -19,10 +19,9 @@
     },
     "news": {
       "empty_feeds": [
-        "lv",
         "lt",
         "ee",
-        "fi",
+        "pl",
         "se",
         "no",
         "emb_de",
@@ -43,9 +42,9 @@
         "us_emb_ru: 405 Client Error: Not Allowed for url: https://ru.usembassy.gov/feed/",
         "us_emb_by: 405 Client Error: Not Allowed for url: https://by.usembassy.gov/feed/"
       ],
-      "new": 50,
+      "new": 53,
       "ok": true,
-      "total": 3941
+      "total": 3838
     }
   }
 }
