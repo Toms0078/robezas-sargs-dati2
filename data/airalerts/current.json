@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-23T09:13:09Z",
- "checkedAt": "2026-12-23T09:13:09Z",
- "note": "Mūsu reģionā aktīvu trauksmju nav; Krievijā: 1.",
+ "updatedAt": "2026-12-23T16:38:49Z",
+ "checkedAt": "2026-12-23T16:38:49Z",
+ "note": "Mūsu reģionā aktīvu trauksmju nav.",
  "source": "GitHub Actions + Gemini",
  "alerts": [
   {
@@ -119,19 +119,20 @@
   {
    "id": "ru-2026-12-23-0855",
    "cc": "RU",
-   "kind": "air",
+   "kind": "missile",
    "level": "red",
-   "status": "active",
+   "status": "ended",
    "start": "2026-12-23T05:46:53Z",
-   "end": null,
+   "end": "2026-12-23T07:08:35Z",
    "areas": [
-    "RU-leningrad"
+    "RU-leningrad",
+    "RU-spb"
    ],
    "channel": "official",
-   "title": "Ļeņingradas apgabalā izsludināta bezpilota lidaparātu un raķešu trauksme.",
-   "text": "Iedzīvotājiem jāievēro drošības pasākumi un jāpaliek telpās.",
-   "source": "ФОНТАНКА.ру",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpNnJDdG5zdzdoVVR6bVRLVktPMVYwdGJhcFlILVpRdnNKS1VYS0tXbE1NZGlpY0I4RE0zQkg5Z0dPN2xNVzhnRGYxSTVEdjRFOS10ZUlEQQ?oc=5",
+   "title": "Ļeņingradas apgabalā un Sanktpēterburgā atcelta raķešu un bezpilota lidaparātu trauksme.",
+   "text": "Trauksme atcelta pēc mērķu likvidēšanas.",
+   "source": "Газета.СПб",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaW1FVEw1TWJuY2RiRGxyV2RBNUc1SjRQQ091b044TGpxYk1RN1BvenFjYkZCbnlQLTRTTnFzWHcwSXllU3BidkFQLWdVMy1HMUJPUEJTYklfcmFoblp1ZEZxZ0RGdzNJdVdXSkUtazRUOURaZGZIQVFyUjNKRm5sYnY2VlVHM3ltTEpISlp6T1NMQQ?oc=5",
    "via": "gemini-fast"
   },
   {
@@ -171,5 +172,5 @@
    "via": "gemini-fast"
   }
  ],
- "fastCheckedAt": "2026-12-23T09:13:09Z"
+ "fastCheckedAt": "2026-12-23T16:38:49Z"
 }
