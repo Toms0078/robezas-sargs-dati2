@@ -1,0 +1,369 @@
+{
+ "updated": "2026-12-26T13:29:24Z",
+ "source": "VesselAPI (vesselapi.com)",
+ "checks": {
+  "riga_events": {
+   "ok": true,
+   "status": 200,
+   "remaining": null,
+   "data": {
+    "portEvents": [
+     {
+      "event": "Departure",
+      "timestamp": "2026-12-26T12:24:00Z",
+      "vessel": {
+       "name": "aidaprima",
+       "imo": 9636955,
+       "mmsi": 247353800
+      },
+      "port": {
+       "name": "riga",
+       "country": "latvia",
+       "unlo_code": "LVRIX"
+      }
+     },
+     {
+      "event": "Departure",
+      "timestamp": "2026-12-26T00:57:00Z",
+      "vessel": {
+       "name": "eco aela",
+       "imo": 9824588,
+       "mmsi": 275031015
+      },
+      "port": {
+       "name": "riga",
+       "country": "latvia",
+       "unlo_code": "LVRIX"
+      }
+     }
+    ]
+   }
+  },
+  "ventspils_events": {
+   "ok": true,
+   "status": 200,
+   "remaining": null,
+   "data": {
+    "portEvents": [
+     {
+      "event": "Arrival",
+      "timestamp": "2026-12-26T13:17:00Z",
+      "vessel": {
+       "name": "taurus",
+       "imo": 9190432,
+       "mmsi": 275475000
+      },
+      "port": {
+       "name": "ventspils",
+       "country": "latvia",
+       "unlo_code": "LVVNT"
+      }
+     },
+     {
+      "event": "Arrival",
+      "timestamp": "2026-12-26T13:11:00Z",
+      "vessel": {
+       "name": "ventspils",
+       "imo": 9219599,
+       "mmsi": 275057000
+      },
+      "port": {
+       "name": "ventspils",
+       "country": "latvia",
+       "unlo_code": "LVVNT"
+      }
+     },
+     {
+      "event": "Arrival",
+      "timestamp": "2026-12-26T13:01:00Z",
+      "vessel": {
+       "name": "pilot ronis",
+       "imo": 1720303,
+       "mmsi": 275465000
+      },
+      "port": {
+       "name": "ventspils",
+       "country": "latvia",
+       "unlo_code": "LVVNT"
+      }
+     },
+     {
+      "event": "Arrival",
+      "timestamp": "2026-12-26T13:00:00Z",
+      "vessel": {
+       "name": "amelia",
+       "imo": 9624768,
+       "mmsi": 357299000
+      },
+      "port": {
+       "name": "ventspils",
+       "country": "latvia",
+       "unlo_code": "LVVNT"
+      }
+     },
+     {
+      "event": "Departure",
+      "timestamp": "2026-12-26T12:55:00Z",
+      "vessel": {
+       "name": "ventspils",
+       "imo": 9219599,
+       "mmsi": 275057000
+      },
+      "port": {
+       "name": "ventspils",
+       "country": "latvia",
+       "unlo_code": "LVVNT"
+      }
+     },
+     {
+      "event": "Departure",
+      "timestamp": "2026-12-26T12:52:00Z",
+      "vessel": {
+       "name": "taurus",
+       "imo": 9190432,
+       "mmsi": 275475000
+      },
+      "port": {
+       "name": "ventspils",
+       "country": "latvia",
+       "unlo_code": "LVVNT"
+      }
+     },
+     {
+      "event": "Departure",
+      "timestamp": "2026-12-26T12:04:00Z",
+      "vessel": {
+       "name": "pilot ronis",
+       "imo": 1720303,
+       "mmsi": 275465000
+      },
+      "port": {
+       "name": "ventspils",
+       "country": "latvia",
+       "unlo_code": "LVVNT"
+      }
+     },
+     {
+      "event": "Arrival",
+      "timestamp": "2026-12-25T14:08:00Z",
+      "vessel": {
+       "name": "taurus",
+       "imo": 9190432,
+       "mmsi": 275475000
+      },
+      "port": {
+       "name": "ventspils",
+       "country": "latvia",
+       "unlo_code": "LVVNT"
+      }
+     },
+     {
+      "event": "Arrival",
+      "timestamp": "2026-12-25T13:50:00Z",
+      "vessel": {
+       "name": "ventspils",
+       "imo": 9219599,
+       "mmsi": 275057000
+      },
+      "port": {
+       "name": "ventspils",
+       "country": "latvia",
+       "unlo_code": "LVVNT"
+      }
+     },
+     {
+      "event": "Arrival",
+      "timestamp": "2026-12-25T13:40:00Z",
+      "vessel": {
+       "name": "sti memphis",
+       "imo": 9681156,
+       "mmsi": 538006010
+      },
+      "port": {
+       "name": "ventspils",
+       "country": "latvia",
+       "unlo_code": "LVVNT"
+      }
+     }
+    ]
+   }
+  },
+  "riga_inbound": {
+   "ok": true,
+   "status": 200,
+   "remaining": null,
+   "data": {
+    "vesselETAs": [
+     {
+      "mmsi": 255915979,
+      "imo": 9407988,
+      "vessel_name": "STEN BERGEN",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 7.3,
+      "eta": "2026-12-26T14:00:00Z",
+      "timestamp": "2026-12-26T08:06:38Z"
+     },
+     {
+      "mmsi": 257077480,
+      "imo": 9017393,
+      "vessel_name": "WILSON SKY",
+      "destination": "LV RIX",
+      "destination_port": "LVRIX",
+      "draught": 5.4,
+      "eta": "2026-12-26T14:00:00Z",
+      "timestamp": "2026-12-26T08:26:10Z"
+     },
+     {
+      "mmsi": 255915598,
+      "imo": 9933793,
+      "vessel_name": "ECO TITAN",
+      "destination": "LV RIX",
+      "destination_port": "LVRIX",
+      "draught": 4.9,
+      "eta": "2026-12-26T17:00:00Z",
+      "timestamp": "2026-12-26T10:06:16Z"
+     },
+     {
+      "mmsi": 209731000,
+      "imo": 9528500,
+      "vessel_name": "DELAMAR",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 4.2,
+      "eta": "2026-12-26T18:00:00Z",
+      "timestamp": "2026-12-26T01:31:44Z"
+     },
+     {
+      "mmsi": 636093185,
+      "imo": 9696527,
+      "vessel_name": "BCH BRAMBERG",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 6.8,
+      "eta": "2026-12-26T18:00:00Z",
+      "timestamp": "2026-12-26T13:11:01Z"
+     },
+     {
+      "mmsi": 209823000,
+      "imo": 9396701,
+      "vessel_name": "RIX GULF",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 3.7,
+      "eta": "2026-12-26T21:00:00Z",
+      "timestamp": "2026-12-26T07:18:01Z"
+     },
+     {
+      "mmsi": 304011027,
+      "imo": 9199256,
+      "vessel_name": "THESEUS",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 3.7,
+      "eta": "2026-12-27T05:00:00Z",
+      "timestamp": "2026-12-25T16:04:31Z"
+     },
+     {
+      "mmsi": 245230000,
+      "imo": 9973327,
+      "vessel_name": "AMALIA",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 8.6,
+      "eta": "2026-12-27T07:00:00Z",
+      "timestamp": "2026-12-26T11:39:25Z"
+     },
+     {
+      "mmsi": 210388000,
+      "imo": 9504114,
+      "vessel_name": "LAUNKALNE",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 5.1,
+      "eta": "2026-12-27T09:50:00Z",
+      "timestamp": "2026-12-26T10:46:50Z"
+     },
+     {
+      "mmsi": 341412000,
+      "imo": 9243851,
+      "vessel_name": "BALTIC EXPRESS",
+      "destination": "RIGA",
+      "destination_port": "LVRIX",
+      "draught": 3.4,
+      "eta": "2026-12-27T12:00:00Z",
+      "timestamp": "2026-12-26T07:43:17Z"
+     },
+     {
+      "mmsi": 311002345,
+      "imo": 1049730,
+      "vessel_name": "MISJE LILY",
+      "destination": "LV RIX",
+      "destination_port": "LVRIX",
+      "draught": 3.9,
+      "eta": "2026-12-27T16:00:00Z",
+      "timestamp": "2026-12-26T11:03:55Z"
+     },
+     {
+      "mmsi": 538011954,
+      "imo": 9827322,
+      "vessel_name": "NIOVI.GR",
+      "destination": "LV RIX",
+      "destination_port": "LVRIX",
+      "draught": 6.3,
+      "eta": "2026-12-27T16:00:00Z",
+      "timestamp": "2026-12-26T13:25:33Z"
+     },
+     {
+      "mmsi": 636018322,
+      "imo": 9162631,
+      "vessel_name": "MSC ASLI II",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 9,
+      "eta": "2026-12-28T04:00:00Z",
+      "timestamp": "2026-12-26T13:06:10Z"
+     },
+     {
+      "mmsi": 255806086,
+      "imo": 9454242,
+      "vessel_name": "SONDERBORG",
+      "destination": "PLGDN>LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 8.6,
+      "eta": "2026-12-28T05:00:00Z",
+      "timestamp": "2026-12-26T13:23:33Z"
+     },
+     {
+      "mmsi": 255845000,
+      "imo": 9968140,
+      "vessel_name": "NORDIC HELENA",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 5.6,
+      "eta": "2026-12-28T14:00:00Z",
+      "timestamp": "2026-12-26T13:19:33Z"
+     },
+     {
+      "mmsi": 304927000,
+      "imo": 9213595,
+      "vessel_name": "BERING",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 6,
+      "eta": "2026-12-28T22:00:00Z",
+      "timestamp": "2026-12-26T13:25:58Z"
+     }
+    ]
+   }
+  },
+  "butinge_area": {
+   "ok": true,
+   "status": 200,
+   "remaining": null,
+   "data": {
+    "vessels": []
+   }
+  }
+ }
+}
