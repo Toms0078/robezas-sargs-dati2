@@ -1,9 +1,28 @@
 {
- "updatedAt": "2026-12-27T14:47:43Z",
- "checkedAt": "2026-12-27T14:47:43Z",
- "note": "Mūsu reģionā aktīvu trauksmju nav.",
+ "updatedAt": "2026-12-27T19:13:21Z",
+ "checkedAt": "2026-12-27T19:13:21Z",
+ "note": "Aktīvas trauksmes mūsu reģionā: 1.",
  "source": "GitHub Actions + Gemini",
  "alerts": [
+  {
+   "id": "pl-2026-12-27-1544",
+   "cc": "PL",
+   "kind": "air",
+   "level": "red",
+   "status": "active",
+   "start": "2026-12-27T14:44:00Z",
+   "end": null,
+   "areas": [
+    "PL-lubelskie",
+    "PL-podkarpackie"
+   ],
+   "channel": "sms",
+   "title": "Polijā, Ļubļinas un Piekarpatu vojevodistēs, izsludināts gaisa apdraudējuma brīdinājums.",
+   "text": "Iedzīvotājiem ieteikts atrast drošu vietu un sekot dienestu norādījumiem.",
+   "source": "Rzeczpospolita",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb1F1VE9kWWpVbHR2VW8zZXNkc3hyd0JBOHNLVTgwTmhmeEJ5SVZVb2ZFY3d6cjlOVVctb2FveU9UeWNOZEx5S09leXZSUXVWdkd2ZXNEWXJhaHhxME1HZVhNbHZYQ19XX0JsWFE2Nlp6OFFCaDNvVGVUdG1MSTJQaERGM0JRdFZrNXpKSmxJTWRJQkpmWTREYm1mOXRHTC1lNkl3Wlhkbnp1MHVnQWRzUXlIeTJ1UVBhR3c?oc=5",
+   "via": "gemini-fast"
+  },
   {
    "id": "pl-2026-12-27-1350",
    "cc": "PL",
@@ -97,6 +116,24 @@
    "via": "gemini-fast"
   },
   {
+   "id": "pl-2026-12-27-1551",
+   "cc": "PL",
+   "kind": "air",
+   "level": "yellow",
+   "status": "ended",
+   "start": null,
+   "end": "2026-12-27T14:51:39Z",
+   "areas": [
+    "PL-podkarpackie"
+   ],
+   "channel": "official",
+   "title": "Piekarpatu vojevodistē atcelts gaisa trauksmes brīdinājums.",
+   "text": "Gaisa trauksme atcelta, dienesti snieguši atjauninātu informāciju.",
+   "source": "Polskie Radio Rzeszów",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeGFzMFRlbjh6RmxpX0dRYzhJMXhkbklpbktySGljaHpUdlp2S1lDZ2M5RmZ4clZPZ1JEb0tNZFRRR1dUWk13cFB1OTI2bkFpRGsxZG9vb3lUOXpLVlA0VUVTSExia08ybXE4aHlhcGZVZnVtUS1GejQyT05sT2ZPSjlTOUE4aC1sTjE2VEM1VUI0QkdpSmc?oc=5",
+   "via": "gemini-fast"
+  },
+  {
    "id": "ru-2026-12-23-0855",
    "cc": "RU",
    "kind": "missile",
@@ -134,5 +171,5 @@
    "via": "gemini-fast"
   }
  ],
- "fastCheckedAt": "2026-12-27T14:47:43Z"
+ "fastCheckedAt": "2026-12-27T19:13:21Z"
 }
