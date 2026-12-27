@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-27T19:13:21Z",
- "checkedAt": "2026-12-27T19:13:21Z",
- "note": "Aktīvas trauksmes mūsu reģionā: 1.",
+ "updatedAt": "2026-12-27T22:52:49Z",
+ "checkedAt": "2026-12-27T22:52:49Z",
+ "note": "Mūsu reģionā aktīvu trauksmju nav; Krievijā: 1.",
  "source": "GitHub Actions + Gemini",
  "alerts": [
   {
@@ -9,7 +9,7 @@
    "cc": "PL",
    "kind": "air",
    "level": "red",
-   "status": "active",
+   "status": "ended",
    "start": "2026-12-27T14:44:00Z",
    "end": null,
    "areas": [
@@ -17,7 +17,7 @@
     "PL-podkarpackie"
    ],
    "channel": "sms",
-   "title": "Polijā, Ļubļinas un Piekarpatu vojevodistēs, izsludināts gaisa apdraudējuma brīdinājums.",
+   "title": "Polijā, Ļubļinas un Piekarpatu vojevodistēs, izsludināts gaisa apdraudējuma brīdinājums. (beigas nav paziņotas)",
    "text": "Iedzīvotājiem ieteikts atrast drošu vietu un sekot dienestu norādījumiem.",
    "source": "Rzeczpospolita",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb1F1VE9kWWpVbHR2VW8zZXNkc3hyd0JBOHNLVTgwTmhmeEJ5SVZVb2ZFY3d6cjlOVVctb2FveU9UeWNOZEx5S09leXZSUXVWdkd2ZXNEWXJhaHhxME1HZVhNbHZYQ19XX0JsWFE2Nlp6OFFCaDNvVGVUdG1MSTJQaERGM0JRdFZrNXpKSmxJTWRJQkpmWTREYm1mOXRHTC1lNkl3Wlhkbnp1MHVnQWRzUXlIeTJ1UVBhR3c?oc=5",
@@ -134,6 +134,24 @@
    "via": "gemini-fast"
   },
   {
+   "id": "ru-2026-12-27-2042",
+   "cc": "RU",
+   "kind": "missile",
+   "level": "red",
+   "status": "active",
+   "start": "2026-12-27T17:42:00Z",
+   "end": null,
+   "areas": [
+    "RU-smolensk"
+   ],
+   "channel": "official",
+   "title": "Smoļenskas apgabalā izsludināts raķešu un bezpilota lidaparātu apdraudējuma režīms.",
+   "text": "Iedzīvotājiem jāievēro drošības pasākumi un jāseko oficiālajai informācijai.",
+   "source": "О чём говорит Смоленск каждый день",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGtNVXpIa1N4RjdvV0syRTVoMVJQUXpfLTZRRnlnLTRQWFpTczBqWGp6ZHk0dVlWY3JPRmpfbDlNNlBCeXMwQThoZHBISFZyTFhGX2xmTUpGM05TSHc3TXE3d0psLXpfd0tDRHd4MnY1aERIbmU2Zm4zMUItMmhWU01kZkZLZlItX3c3QnVBZHBrX2JXb0tOQmZfUjh6U2pBN3NaWFpQaFZPZFUw?oc=5",
+   "via": "gemini-fast"
+  },
+  {
    "id": "ru-2026-12-23-0855",
    "cc": "RU",
    "kind": "missile",
@@ -171,5 +189,5 @@
    "via": "gemini-fast"
   }
  ],
- "fastCheckedAt": "2026-12-27T19:13:21Z"
+ "fastCheckedAt": "2026-12-27T22:52:49Z"
 }
