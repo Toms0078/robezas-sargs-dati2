@@ -1,0 +1,173 @@
+{
+ "updated": "2026-12-29T15:15:14Z",
+ "source": "VesselAPI (vesselapi.com)",
+ "checks": {
+  "riga_events": {
+   "ok": true,
+   "status": 200,
+   "remaining": null,
+   "data": {
+    "portEvents": [
+     {
+      "event": "Arrival",
+      "timestamp": "2026-12-29T04:09:00Z",
+      "vessel": {
+       "name": "x-press godavari",
+       "imo": 9353735,
+       "mmsi": 229191000
+      },
+      "port": {
+       "name": "riga",
+       "country": "latvia",
+       "unlo_code": "LVRIX"
+      }
+     }
+    ]
+   }
+  },
+  "ventspils_events": {
+   "ok": true,
+   "status": 200,
+   "remaining": null,
+   "data": {
+    "portEvents": [
+     {
+      "event": "Arrival",
+      "timestamp": "2026-12-29T05:20:00Z",
+      "vessel": {
+       "name": "stena baltica",
+       "imo": 9329851,
+       "mmsi": 219029947
+      },
+      "port": {
+       "name": "ventspils",
+       "country": "latvia",
+       "unlo_code": "LVVNT"
+      }
+     },
+     {
+      "event": "Departure",
+      "timestamp": "2026-12-28T20:50:00Z",
+      "vessel": {
+       "name": "stena scandica",
+       "imo": 9329849,
+       "mmsi": 219029263
+      },
+      "port": {
+       "name": "ventspils",
+       "country": "latvia",
+       "unlo_code": "LVVNT"
+      }
+     }
+    ]
+   }
+  },
+  "riga_inbound": {
+   "ok": true,
+   "status": 200,
+   "remaining": null,
+   "data": {
+    "vesselETAs": [
+     {
+      "mmsi": 305649000,
+      "imo": 9467172,
+      "vessel_name": "HUMBER SPRINTER",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 4,
+      "eta": "2026-12-29T16:00:00Z",
+      "timestamp": "2026-12-28T18:23:46Z"
+     },
+     {
+      "mmsi": 246670000,
+      "imo": 9548304,
+      "vessel_name": "LONGVANN",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 4,
+      "eta": "2026-12-29T18:00:00Z",
+      "timestamp": "2026-12-29T09:58:43Z"
+     },
+     {
+      "mmsi": 255915667,
+      "imo": 9977426,
+      "vessel_name": "ELBINSEL",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 8.1,
+      "eta": "2026-12-29T19:30:00Z",
+      "timestamp": "2026-12-29T15:13:53Z"
+     },
+     {
+      "mmsi": 309701000,
+      "imo": 9038397,
+      "vessel_name": "JOMI",
+      "destination": "RIGA",
+      "destination_port": "LVRIX",
+      "draught": 4.6,
+      "eta": "2026-12-30T02:30:00Z",
+      "timestamp": "2026-12-29T15:13:15Z"
+     },
+     {
+      "mmsi": 636016436,
+      "imo": 9227314,
+      "vessel_name": "MSC ZLATA R",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 10.5,
+      "eta": "2026-12-30T04:00:00Z",
+      "timestamp": "2026-12-29T15:13:41Z"
+     },
+     {
+      "mmsi": 212338000,
+      "imo": 9956305,
+      "vessel_name": "ASTRAMAR",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 4.7,
+      "eta": "2026-12-30T07:00:00Z",
+      "timestamp": "2026-12-29T12:38:12Z"
+     },
+     {
+      "mmsi": 210028000,
+      "imo": 9866249,
+      "vessel_name": "CONTSHIPS BOREALIS",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 8.4,
+      "eta": "2026-12-30T10:00:00Z",
+      "timestamp": "2026-12-29T15:09:22.245192Z"
+     },
+     {
+      "mmsi": 255805840,
+      "imo": 9323479,
+      "vessel_name": "SAMSKIP EXPRESS",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 6.2,
+      "eta": "2026-12-30T14:30:00Z",
+      "timestamp": "2026-12-29T15:13:29Z"
+     },
+     {
+      "mmsi": 622120320,
+      "imo": 9139268,
+      "vessel_name": "ESNA",
+      "destination": "RIGA",
+      "destination_port": "LVRIX",
+      "draught": 7.3,
+      "eta": "2026-12-31T10:00:00Z",
+      "timestamp": "2026-12-29T10:58:24Z"
+     }
+    ]
+   }
+  },
+  "butinge_area": {
+   "ok": true,
+   "status": 200,
+   "remaining": null,
+   "data": {
+    "vessels": []
+   }
+  }
+ }
+}
