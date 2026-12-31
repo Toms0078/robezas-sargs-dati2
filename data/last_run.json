@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-31T11:04:08+00:00",
+  "run_at": "2026-12-31T18:49:50+00:00",
   "sources": {
     "adv_CA": {
       "countries": 9,
@@ -16,6 +16,17 @@
     "adv_US": {
       "countries": 9,
       "ok": true
+    },
+    "bio": {
+      "empty_feeds": [
+        "cdc_han"
+      ],
+      "errors": [
+        "cidrap: 403 Client Error: Forbidden for url: https://www.cidrap.umn.edu/news/rss.xml"
+      ],
+      "new": 237,
+      "ok": true,
+      "total": 6910
     },
     "news": {
       "empty_feeds": [
@@ -40,9 +51,9 @@
         "us_emb_ru: 405 Client Error: Not Allowed for url: https://ru.usembassy.gov/feed/",
         "us_emb_by: 405 Client Error: Not Allowed for url: https://by.usembassy.gov/feed/"
       ],
-      "new": 60,
+      "new": 27,
       "ok": true,
-      "total": 3649
+      "total": 3676
     }
   }
 }
