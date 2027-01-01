@@ -1,0 +1,223 @@
+{
+ "updated": "2027-01-01T15:11:35Z",
+ "source": "VesselAPI (vesselapi.com)",
+ "checks": {
+  "riga_events": {
+   "ok": true,
+   "status": 200,
+   "remaining": null,
+   "data": {
+    "portEvents": []
+   }
+  },
+  "ventspils_events": {
+   "ok": true,
+   "status": 200,
+   "remaining": null,
+   "data": {
+    "portEvents": [
+     {
+      "event": "Arrival",
+      "timestamp": "2027-01-01T12:48:00Z",
+      "vessel": {
+       "name": "lv warship p-06",
+       "mmsi": 275417000
+      },
+      "port": {
+       "name": "ventspils",
+       "country": "latvia",
+       "unlo_code": "LVVNT"
+      }
+     },
+     {
+      "event": "Departure",
+      "timestamp": "2027-01-01T11:25:00Z",
+      "vessel": {
+       "name": "saana",
+       "imo": 9739836,
+       "mmsi": 230706000
+      },
+      "port": {
+       "name": "ventspils",
+       "country": "latvia",
+       "unlo_code": "LVVNT"
+      }
+     },
+     {
+      "event": "Arrival",
+      "timestamp": "2027-01-01T00:08:00Z",
+      "vessel": {
+       "name": "hegemann i",
+       "imo": 9113070,
+       "mmsi": 211223190
+      },
+      "port": {
+       "name": "ventspils",
+       "country": "latvia",
+       "unlo_code": "LVVNT"
+      }
+     },
+     {
+      "event": "Departure",
+      "timestamp": "2026-12-31T16:54:00Z",
+      "vessel": {
+       "name": "hegemann i",
+       "imo": 9113070,
+       "mmsi": 211223190
+      },
+      "port": {
+       "name": "ventspils",
+       "country": "latvia",
+       "unlo_code": "LVVNT"
+      }
+     },
+     {
+      "event": "Arrival",
+      "timestamp": "2026-12-31T16:48:00Z",
+      "vessel": {
+       "name": "hegemann i",
+       "imo": 9113070,
+       "mmsi": 211223190
+      },
+      "port": {
+       "name": "ventspils",
+       "country": "latvia",
+       "unlo_code": "LVVNT"
+      }
+     },
+     {
+      "event": "Departure",
+      "timestamp": "2026-12-31T15:17:00Z",
+      "vessel": {
+       "name": "hegemann i",
+       "imo": 9113070,
+       "mmsi": 211223190
+      },
+      "port": {
+       "name": "ventspils",
+       "country": "latvia",
+       "unlo_code": "LVVNT"
+      }
+     }
+    ]
+   }
+  },
+  "riga_inbound": {
+   "ok": true,
+   "status": 200,
+   "remaining": null,
+   "data": {
+    "vesselETAs": [
+     {
+      "mmsi": 244339000,
+      "imo": 9874090,
+      "vessel_name": "ARKLOW GLEN",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 4.1,
+      "eta": "2027-01-02T01:00:00Z",
+      "timestamp": "2026-12-31T19:04:45Z"
+     },
+     {
+      "mmsi": 249454000,
+      "imo": 9497165,
+      "vessel_name": "REA",
+      "destination": "LV RIX",
+      "destination_port": "LVRIX",
+      "draught": 6.2,
+      "eta": "2027-01-02T01:00:00Z",
+      "timestamp": "2026-12-31T20:41:21Z"
+     },
+     {
+      "mmsi": 255805884,
+      "imo": 9386718,
+      "vessel_name": "ELBSUMMER",
+      "destination": "LVRIX VIA NOK",
+      "destination_port": "LVRIX",
+      "draught": 8.3,
+      "eta": "2027-01-02T03:00:00Z",
+      "timestamp": "2027-01-01T05:42:20Z"
+     },
+     {
+      "mmsi": 245901000,
+      "imo": 9547324,
+      "vessel_name": "LONGVIKING",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 3.9,
+      "eta": "2027-01-02T04:00:00Z",
+      "timestamp": "2026-12-31T20:36:15Z"
+     },
+     {
+      "mmsi": 305170000,
+      "imo": 9454462,
+      "vessel_name": "ELISE",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 3.1,
+      "eta": "2027-01-02T12:00:00Z",
+      "timestamp": "2026-12-31T17:10:24Z"
+     },
+     {
+      "mmsi": 255806247,
+      "imo": 9237010,
+      "vessel_name": "SILVA",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 4.2,
+      "eta": "2027-01-02T16:00:00Z",
+      "timestamp": "2027-01-01T06:57:39Z"
+     },
+     {
+      "mmsi": 209325000,
+      "imo": 9065948,
+      "vessel_name": "RIX RIVER",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 3.5,
+      "eta": "2027-01-02T19:00:00Z",
+      "timestamp": "2027-01-01T05:06:26Z"
+     },
+     {
+      "mmsi": 255916551,
+      "imo": 1112331,
+      "vessel_name": "BALTIC POLAND",
+      "destination": "LV RIX",
+      "destination_port": "LVRIX",
+      "draught": 3.9,
+      "eta": "2027-01-02T22:00:00Z",
+      "timestamp": "2026-12-31T21:59:33Z"
+     },
+     {
+      "mmsi": 245399000,
+      "imo": 9835018,
+      "vessel_name": "LADY HANNAH",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 3.8,
+      "eta": "2027-01-03T21:00:00Z",
+      "timestamp": "2027-01-01T06:59:02Z"
+     },
+     {
+      "mmsi": 352006552,
+      "imo": 1060655,
+      "vessel_name": "SPRING ODYSSEY",
+      "destination": "LVRIX",
+      "destination_port": "LVRIX",
+      "draught": 7,
+      "eta": "2027-01-04T07:00:00Z",
+      "timestamp": "2027-01-01T15:05:07Z"
+     }
+    ]
+   }
+  },
+  "butinge_area": {
+   "ok": true,
+   "status": 200,
+   "remaining": null,
+   "data": {
+    "vessels": []
+   }
+  }
+ }
+}
